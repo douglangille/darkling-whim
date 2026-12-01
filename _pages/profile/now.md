@@ -10,7 +10,7 @@ redirect_from:
   - /home/
 ---
 
-*What I'm actively working on as of November 2026.*
+*What I'm actively working on as of December 2026.*
 
 ## Current Writing
 
