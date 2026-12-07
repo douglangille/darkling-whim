@@ -1157,23 +1157,23 @@
   "2014-02-28-moon-and-badge",
   "2014-06-27-clown-car",
   "2014-02-28-hold-the-phone",
-  "2026-09-08-someone-to-watch-over-me"
+  "2026-12-07-klick-88"
  ],
  "2014-11-28-riding-the-80": [
   "2014-06-24-riding-the-train",
   "2014-11-28-the-last-ride",
+  "2026-12-07-klick-88",
   "2014-10-31-is-this-the-end-haley",
   "2026-11-30-vinegar",
-  "2014-09-26-tommy-and-jamie",
-  "2013-11-29-haleys-homecoming"
+  "2014-09-26-tommy-and-jamie"
  ],
  "2014-11-28-the-last-ride": [
   "2014-11-28-riding-the-80",
   "2014-07-10-the-hike",
   "2014-10-31-is-this-the-end-haley",
+  "2026-12-07-klick-88",
   "2015-02-09-sunset-heat",
-  "2015-01-23-down-the-hill",
-  "2013-10-18-flying-home"
+  "2015-01-23-down-the-hill"
  ],
  "2014-12-02-full-circle": [
   "2016-01-10-good-morning",
@@ -1572,8 +1572,8 @@
   "2016-01-10-good-morning",
   "2013-03-14-stormy-night",
   "2014-01-14-haley-meets-jimmy",
-  "2014-05-20-smoke",
-  "2026-11-30-vinegar"
+  "2026-12-07-klick-88",
+  "2014-05-20-smoke"
  ],
  "2015-05-25-at-night": [
   "2014-03-20-late-at-night",
@@ -1876,8 +1876,8 @@
   "2026-03-18-the-phone",
   "2026-11-30-vinegar",
   "2014-11-14-haley-on-the-road",
-  "2026-07-19-still",
-  "2014-06-27-clown-car"
+  "2026-12-07-klick-88",
+  "2026-07-19-still"
  ],
  "2026-02-07-the-voicemail": [
   "2026-03-18-the-phone",
@@ -2131,17 +2131,17 @@
   "2014-08-02-haley-burning",
   "2014-10-31-is-this-the-end-haley",
   "2014-11-14-haley-on-the-road",
+  "2026-12-07-klick-88",
   "2014-01-14-haley-meets-jimmy",
-  "2015-01-15-the-sentinel",
-  "2013-03-14-stormy-night"
+  "2015-01-15-the-sentinel"
  ],
  "2026-09-15-the-tenant": [
   "2015-01-15-the-sentinel",
   "2014-12-09-the-bonded",
   "2026-05-18-figured-youd-understand",
+  "2026-12-07-klick-88",
   "2013-03-14-stormy-night",
-  "2026-02-07-the-voicemail",
-  "2014-11-09-haley-on-a-plane"
+  "2026-02-07-the-voicemail"
  ],
  "2026-09-21-black-malibu": [
   "2026-11-30-vinegar",
@@ -2161,11 +2161,11 @@
  ],
  "2026-10-06-clarence": [
   "2013-07-02-tommy-collects",
+  "2026-12-07-klick-88",
   "2014-05-16-wendells-solution",
   "2014-05-04-justin-takes-control",
   "2013-10-13-eddie-zero",
-  "2014-05-20-smoke",
-  "2014-02-15-lies"
+  "2014-05-20-smoke"
  ],
  "2026-10-17-sell-me-this-pen": [
   "2026-05-11-filed-under",
@@ -2206,5 +2206,13 @@
   "2015-08-21-eye-spy",
   "2026-07-19-still",
   "2016-01-10-good-morning"
+ ],
+ "2026-12-07-klick-88": [
+  "2014-01-14-haley-meets-jimmy",
+  "2015-02-12-frannie-takes-the-train",
+  "2014-11-14-haley-on-the-road",
+  "2013-10-04-daveys-boat",
+  "2026-09-08-someone-to-watch-over-me",
+  "2026-09-15-the-tenant"
  ]
 }
