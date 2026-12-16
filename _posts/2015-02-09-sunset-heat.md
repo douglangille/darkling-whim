@@ -3,16 +3,24 @@ title: Sunset Heat
 date: 2015-02-09 08:00:00 -0400
 excerpt: I put the rest of the tools in the trunk and wheeled it over to the tie-downs.
 header:
-  teaser: /assets/images/sunset-heat/end-of-the-day.jpg
-  overlay_image: /assets/images/sunset-heat/end-of-the-day.jpg
+  teaser: /assets/images/sunset-heat/feature.jpg
+  overlay_image: /assets/images/sunset-heat/feature.jpg
 categories: []
 tags:
   - grounded
   - solitude
   - melancholy
-feature: /assets/images/sunset-heat/end-of-the-day.jpg
-image_type: "unknown"
-image_status: "unresolved"
+feature: /assets/images/sunset-heat/feature.jpg
+image: /assets/images/sunset-heat/feature.jpg
+image_alt: "A warship and a helicopter against a sunset sea"
+image_type: "photo"
+image_status: "verified"
+image_creator: "Germannavyphotograph"
+image_creator_url: "https://www.pexels.com/@germannavyphotograph-1195753"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/silhouette-of-warship-on-the-sea-18959229/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # Sunset Heat
 

@@ -13,10 +13,12 @@ tags:
   - revised
 feature: /assets/images/the-gators-of-mars/teeth-471546_1280.jpg
 image_type: "photo"
-image_status: "inferred"
+image_status: "verified"
+image_creator: "fotshot"
+image_creator_url: "https://pixabay.com/users/fotshot-401149/"
 image_source: "Pixabay"
-image_source_url: "https://pixabay.com/photos/id-471546/"
-image_license: "CC0 (Pixabay terms before 2019)"
+image_source_url: "https://pixabay.com/photos/teeth-jaw-jawbone-carnivore-471546/"
+image_license: "CC0"
 image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # The Gators of Mars

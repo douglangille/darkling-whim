@@ -12,10 +12,12 @@ tags:
   - tension
 feature: /assets/images/cut-and-run/sun-19814.jpg
 image_type: "photo"
-image_status: "inferred"
+image_status: "verified"
+image_creator: "PublicDomainPictures"
+image_creator_url: "https://pixabay.com/users/PublicDomainPictures-14/"
 image_source: "Pixabay"
-image_source_url: "https://pixabay.com/photos/id-19814/"
-image_license: "CC0 (Pixabay terms before 2019)"
+image_source_url: "https://pixabay.com/photos/sun-set-sunset-fire-sea-ocean-19814/"
+image_license: "CC0"
 image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Cut and Run

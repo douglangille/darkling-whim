@@ -12,10 +12,12 @@ tags:
   - tension
 feature: /assets/images/of-blood-and-text-messaging/smartphone-593318.jpg
 image_type: "photo"
-image_status: "inferred"
+image_status: "verified"
+image_creator: "StartupStockPhotos"
+image_creator_url: "https://pixabay.com/users/StartupStockPhotos-690514/"
 image_source: "Pixabay"
-image_source_url: "https://pixabay.com/photos/id-593318/"
-image_license: "CC0 (Pixabay terms before 2019)"
+image_source_url: "https://pixabay.com/photos/smartphone-iphone-apple-inc-phone-593318/"
+image_license: "CC0"
 image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Of Blood and Text Messaging

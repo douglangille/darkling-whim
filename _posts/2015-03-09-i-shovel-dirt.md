@@ -12,10 +12,12 @@ tags:
   - melancholy
 feature: /assets/images/i-shovel-dirt/man-80101_1920.jpg
 image_type: "photo"
-image_status: "inferred"
+image_status: "verified"
+image_creator: "12019"
+image_creator_url: "https://pixabay.com/users/12019-12019/"
 image_source: "Pixabay"
-image_source_url: "https://pixabay.com/photos/id-80101/"
-image_license: "CC0 (Pixabay terms before 2019)"
+image_source_url: "https://pixabay.com/photos/man-working-shovel-building-80101/"
+image_license: "CC0"
 image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # I Shovel Dirt

@@ -3,22 +3,24 @@ title: Second Chances
 date: 2014-02-04 08:00:00 -0400
 excerpt: Archie winced and swallowed.
 header:
-  teaser: /assets/images/second-chances/bar_by_zeitweilig.jpg
-  overlay_image: /assets/images/second-chances/bar_by_zeitweilig.jpg
+  teaser: /assets/images/second-chances/feature.jpg
+  overlay_image: /assets/images/second-chances/feature.jpg
 categories: []
 tags:
   - grounded
   - intimacy
   - wit
-feature: /assets/images/second-chances/bar_by_zeitweilig.jpg
+feature: /assets/images/second-chances/feature.jpg
+image: /assets/images/second-chances/feature.jpg
+image_alt: "A bartender setting a glass of beer on the bar"
 image_type: "photo"
 image_status: "verified"
-image_title: "Bar"
-image_creator: "zeitweilig"
-image_creator_url: "https://www.deviantart.com/zeitweilig"
-image_source: "DeviantArt"
-image_source_url: "https://www.deviantart.com/zeitweilig/art/Bar-42215166"
-image_license: "All rights reserved"
+image_creator: "cottonbro studio"
+image_creator_url: "https://www.pexels.com/@cottonbro"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/photo-of-a-person-s-hand-holding-a-glass-of-beer-5530256/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # Second Chances
 

@@ -11,8 +11,9 @@ tags:
   - kith-kin
   - melancholy
 feature: /assets/images/alone-on-tazin-lake/IMG-20121020-00007.jpg
-image_type: "unknown"
-image_status: "unresolved"
+image_type: "own"
+image_status: "verified"
+image_creator: "Doug Langille"
 ---
 # Alone on Tazin Lake
 

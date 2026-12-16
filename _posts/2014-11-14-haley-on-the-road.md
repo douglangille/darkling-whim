@@ -13,10 +13,12 @@ tags:
   - haley
 feature: /assets/images/haley-on-the-road/road-166543.jpg
 image_type: "photo"
-image_status: "inferred"
+image_status: "verified"
+image_creator: "44833"
+image_creator_url: "https://pixabay.com/users/44833-44833/"
 image_source: "Pixabay"
-image_source_url: "https://pixabay.com/photos/id-166543/"
-image_license: "CC0 (Pixabay terms before 2019)"
+image_source_url: "https://pixabay.com/photos/road-pavement-road-marking-166543/"
+image_license: "CC0"
 image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Haley on the Road

@@ -12,10 +12,12 @@ tags:
   - eerie
 feature: /assets/images/observation/starbucks-569062_1280.jpg
 image_type: "photo"
-image_status: "inferred"
+image_status: "verified"
+image_creator: "JESHOOTS-com"
+image_creator_url: "https://pixabay.com/users/JESHOOTS-com-264599/"
 image_source: "Pixabay"
-image_source_url: "https://pixabay.com/photos/id-569062/"
-image_license: "CC0 (Pixabay terms before 2019)"
+image_source_url: "https://pixabay.com/photos/starbucks-drink-enjoy-cup-woman-569062/"
+image_license: "CC0"
 image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Observation

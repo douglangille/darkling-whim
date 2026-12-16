@@ -3,17 +3,25 @@ title: Last Glimpse
 date: 2014-09-19 08:00:00 -0400
 excerpt: I found the perfect spot, for us to share a final gaze
 header:
-  teaser: /assets/images/last-glimpse/armagedon-6.jpg
-  overlay_image: /assets/images/last-glimpse/armagedon-6.jpg
+  teaser: /assets/images/last-glimpse/feature.jpg
+  overlay_image: /assets/images/last-glimpse/feature.jpg
 categories: []
 tags:
   - speculative
   - intimacy
   - melancholy
   - poetry
-feature: /assets/images/last-glimpse/armagedon-6.jpg
-image_type: "unknown"
-image_status: "unresolved"
+feature: /assets/images/last-glimpse/feature.jpg
+image: /assets/images/last-glimpse/feature.jpg
+image_alt: "Two figures on a beach under a night sky with a comet"
+image_type: "photo"
+image_status: "verified"
+image_creator: "Angel Cristi"
+image_creator_url: "https://www.pexels.com/@angel-cristi-34806331"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/a-couple-on-the-beach-at-nighttime-11733064/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # Last Glimpse
 

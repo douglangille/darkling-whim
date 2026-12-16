@@ -11,10 +11,13 @@ tags:
   - intimacy
   - wit
 feature: /assets/images/scott-woos-amy/ec33b10820f71c3e81584d04ee44408be273e7d61db212449cf2_640_moon.jpg
-image_type: "photo"
-image_status: "inferred"
+image_type: "art"
+image_status: "verified"
+image_creator: "Bingodesigns"
+image_creator_url: "https://pixabay.com/users/Bingodesigns-213864/"
 image_source: "Pixabay"
-image_license: "CC0 (Pixabay terms before 2019)"
+image_source_url: "https://pixabay.com/illustrations/couple-romantic-silhouette-lovers-560783/"
+image_license: "CC0"
 image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Scott Woos Dez

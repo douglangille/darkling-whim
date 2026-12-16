@@ -1,19 +1,26 @@
 ---
 title: Haley Alone
 date: 2021-02-04 08:00:00 -0400
-image: /assets/images/haley-alone/img_0014.jpg
+image: /assets/images/haley-alone/feature.jpg
 header:
-  teaser: /assets/images/haley-alone/img_0014.jpg
-  overlay_image: /assets/images/haley-alone/img_0014.jpg
+  teaser: /assets/images/haley-alone/feature.jpg
+  overlay_image: /assets/images/haley-alone/feature.jpg
 excerpt: Nothing but a trail of broken bone and rotten flesh.
 tags:
   - dark
   - solitude
   - melancholy
   - haley
-feature: /assets/images/haley-alone/img_0014.jpg
-image_type: "unknown"
-image_status: "unresolved"
+feature: /assets/images/haley-alone/feature.jpg
+image_alt: "A knife beside its leather sheath"
+image_type: "photo"
+image_status: "verified"
+image_creator: "KhanaBadosh"
+image_creator_url: "https://pixabay.com/users/KhanaBadosh-17540597/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/hunting-knife-damascus-steel-dagger-5420254/"
+image_license: "Pixabay Content License"
+image_license_url: "https://pixabay.com/service/license-summary/"
 ---
 # Haley Alone
 

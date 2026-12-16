@@ -13,10 +13,12 @@ tags:
   - wit
 feature: /assets/images/beating-the-heat/legs-434918_1280.jpg
 image_type: "photo"
-image_status: "inferred"
+image_status: "verified"
+image_creator: "Greyerbaby"
+image_creator_url: "https://pixabay.com/users/Greyerbaby-2323/"
 image_source: "Pixabay"
-image_source_url: "https://pixabay.com/photos/id-434918/"
-image_license: "CC0 (Pixabay terms before 2019)"
+image_source_url: "https://pixabay.com/photos/shoes-legs-car-car-window-woman-434918/"
+image_license: "CC0"
 image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Beating the Heat

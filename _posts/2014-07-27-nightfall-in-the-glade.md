@@ -3,16 +3,24 @@ title: Nightfall in the Glade
 date: 2014-07-27 08:00:00 -0400
 excerpt: Legato and Mezzo flew as if their wings were aflame, knocking baskets of gathered berries to the forest floor far below.
 header:
-  teaser: /assets/images/nightfall-in-the-glade/Forest_Glade.jpg
-  overlay_image: /assets/images/nightfall-in-the-glade/Forest_Glade.jpg
+  teaser: /assets/images/nightfall-in-the-glade/feature.jpg
+  overlay_image: /assets/images/nightfall-in-the-glade/feature.jpg
 categories: []
 tags:
   - speculative
   - kith-kin
   - tension
-feature: /assets/images/nightfall-in-the-glade/Forest_Glade.jpg
-image_type: "unknown"
-image_status: "unresolved"
+feature: /assets/images/nightfall-in-the-glade/feature.jpg
+image: /assets/images/nightfall-in-the-glade/feature.jpg
+image_alt: "The last sun coming through trees into a dark glade"
+image_type: "photo"
+image_status: "verified"
+image_creator: "Irina Iriser"
+image_creator_url: "https://www.pexels.com/@iriser"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/silhouette-of-trees-1105823/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # Nightfall in the Glade
 

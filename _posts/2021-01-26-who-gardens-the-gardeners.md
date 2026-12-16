@@ -11,9 +11,11 @@ tags:
   - eerie
 feature: /assets/images/who-gardens-the-gardeners/pexels-photo-38136.jpeg
 image_type: "photo"
-image_status: "inferred"
+image_status: "verified"
+image_creator: "vee terzy"
+image_creator_url: "https://www.pexels.com/@veeterzy"
 image_source: "Pexels"
-image_source_url: "https://www.pexels.com/photo/38136/"
+image_source_url: "https://www.pexels.com/photo/green-leafed-tree-38136/"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 ---

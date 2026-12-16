@@ -3,16 +3,24 @@ title: The Perfect Trick
 date: 2014-09-13 08:00:00 -0400
 excerpt: All eyes were either on Scott's hands or Dez's outfit.
 header:
-  teaser: /assets/images/the-perfect-trick/12-magic-tricks-rescan1.jpg
-  overlay_image: /assets/images/the-perfect-trick/12-magic-tricks-rescan1.jpg
+  teaser: /assets/images/the-perfect-trick/feature.jpg
+  overlay_image: /assets/images/the-perfect-trick/feature.jpg
 categories: []
 tags:
   - grounded
   - kith-kin
   - wit
-feature: /assets/images/the-perfect-trick/12-magic-tricks-rescan1.jpg
-image_type: "unknown"
-image_status: "unresolved"
+feature: /assets/images/the-perfect-trick/feature.jpg
+image: /assets/images/the-perfect-trick/feature.jpg
+image_alt: "Hands holding a deck of cards beside stacked chips"
+image_type: "photo"
+image_status: "verified"
+image_creator: "Marin Tulard"
+image_creator_url: "https://www.pexels.com/@marin-tulard-1632272"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/person-holding-playing-cards-6038117/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # The Perfect Trick
 

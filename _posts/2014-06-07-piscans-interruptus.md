@@ -3,16 +3,24 @@ title: Piscans Interruptus
 date: 2014-06-07 08:00:00 -0400
 excerpt: Captain Nestor breathed a sigh of relief as his yacht left the hanger bay of the Vindictus.
 header:
-  teaser: /assets/images/piscans-interruptus/Fishing-spinning-reel.jpg
-  overlay_image: /assets/images/piscans-interruptus/Fishing-spinning-reel.jpg
+  teaser: /assets/images/piscans-interruptus/feature.jpg
+  overlay_image: /assets/images/piscans-interruptus/feature.jpg
 categories: []
 tags:
   - speculative
   - solitude
   - tension
-feature: /assets/images/piscans-interruptus/Fishing-spinning-reel.jpg
-image_type: "unknown"
-image_status: "unresolved"
+feature: /assets/images/piscans-interruptus/feature.jpg
+image: /assets/images/piscans-interruptus/feature.jpg
+image_alt: "A spacecraft passing a ringed planet"
+image_type: "photo"
+image_status: "verified"
+image_creator: "Adis Resic"
+image_creator_url: "https://www.pexels.com/@adis-resic-297996969"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/spacecraft-orbiting-ringed-planet-in-cosmic-scene-36941390/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # Piscans Interruptus
 

@@ -3,22 +3,24 @@ title: Scrambled
 date: 2014-03-31 08:00:00 -0400
 excerpt: '"I hate to bother you, but I have something important to ask," said the new waitress, setting down my plate of scrambled eggs.'
 header:
-  teaser: /assets/images/scrambled/Soft_Scrambled_Eggs_by_linde_lazer.jpg
-  overlay_image: /assets/images/scrambled/Soft_Scrambled_Eggs_by_linde_lazer.jpg
+  teaser: /assets/images/scrambled/feature.jpg
+  overlay_image: /assets/images/scrambled/feature.jpg
 categories: []
 tags:
   - grounded
   - solitude
   - melancholy
-feature: /assets/images/scrambled/Soft_Scrambled_Eggs_by_linde_lazer.jpg
+feature: /assets/images/scrambled/feature.jpg
+image: /assets/images/scrambled/feature.jpg
+image_alt: "A plate of scrambled eggs and bread beside a coffee cup"
 image_type: "photo"
 image_status: "verified"
-image_title: "Soft-Scrambled Eggs"
-image_creator: "l-lazer"
-image_creator_url: "https://www.deviantart.com/l-lazer"
-image_source: "DeviantArt"
-image_source_url: "https://www.deviantart.com/linde-lazer/art/Soft-Scrambled-Eggs-122355505"
-image_license: "All rights reserved"
+image_creator: "aedrozda"
+image_creator_url: "https://pixabay.com/users/aedrozda-1654969/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/breakfast-caf%C3%A9-eating-lunch-egg-1051201/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Scrambled
 

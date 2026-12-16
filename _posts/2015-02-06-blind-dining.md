@@ -3,16 +3,24 @@ title: Blind Dining
 date: 2015-02-06 08:00:00 -0400
 excerpt: '"Eyes up, soldier," she said and I did.'
 header:
-  teaser: /assets/images/blind-dining/7a730fbeb1bc984eebbc569b0fae90ed.jpg
-  overlay_image: /assets/images/blind-dining/7a730fbeb1bc984eebbc569b0fae90ed.jpg
+  teaser: /assets/images/blind-dining/feature.jpg
+  overlay_image: /assets/images/blind-dining/feature.jpg
 categories: []
 tags:
   - grounded
   - intimacy
   - tension
-feature: /assets/images/blind-dining/7a730fbeb1bc984eebbc569b0fae90ed.jpg
-image_type: "unknown"
-image_status: "unresolved"
+feature: /assets/images/blind-dining/feature.jpg
+image: /assets/images/blind-dining/feature.jpg
+image_alt: "Wine glasses and place settings on a dim restaurant table"
+image_type: "photo"
+image_status: "verified"
+image_creator: "Mayara Caroline  Mombelli"
+image_creator_url: "https://www.pexels.com/@mayaramombellifotografias"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/cozy-romantic-dinner-table-setting-with-red-accents-40551183/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # Blind Dining
 

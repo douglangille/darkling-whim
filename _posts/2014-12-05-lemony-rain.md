@@ -12,10 +12,12 @@ tags:
   - wit
 feature: /assets/images/lemony-rain/lemon-364274.jpg
 image_type: "photo"
-image_status: "inferred"
+image_status: "verified"
+image_creator: "katy001"
+image_creator_url: "https://pixabay.com/users/katy001-286527/"
 image_source: "Pixabay"
-image_source_url: "https://pixabay.com/photos/id-364274/"
-image_license: "CC0 (Pixabay terms before 2019)"
+image_source_url: "https://pixabay.com/photos/lemon-fruit-yellow-drop-364274/"
+image_license: "CC0"
 image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Lemony Rain

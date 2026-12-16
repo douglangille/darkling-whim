@@ -2,8 +2,8 @@
 title: The Bogeyman
 date: 2014-03-20 08:00:00 -0400
 header:
-  teaser: /assets/images/the-bogeyman/RSS006.jpg
-  overlay_image: /assets/images/the-bogeyman/RSS006.jpg
+  teaser: /assets/images/the-bogeyman/feature.jpg
+  overlay_image: /assets/images/the-bogeyman/feature.jpg
   overlay_filter: 0.4
 excerpt: Amen.
 categories: []
@@ -12,9 +12,17 @@ tags:
   - solitude
   - eerie
   - poetry
-feature: /assets/images/the-bogeyman/RSS006.jpg
-image_type: "unknown"
-image_status: "unresolved"
+feature: /assets/images/the-bogeyman/feature.jpg
+image: /assets/images/the-bogeyman/feature.jpg
+image_alt: "Light showing around a door left ajar in the dark"
+image_type: "photo"
+image_status: "verified"
+image_creator: "Pexels"
+image_creator_url: "https://pixabay.com/users/Pexels-2286921/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/dark-door-door-handle-light-open-1852985/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # The Bogeyman
 

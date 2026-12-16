@@ -2,8 +2,8 @@
 title: Cowboy Games
 date: 2014-03-20 08:00:00 -0400
 header:
-  teaser: /assets/images/cowboy-games/c6628979e34af213c77d34b7db2fd12a-d4b6j17.jpg
-  overlay_image: /assets/images/cowboy-games/c6628979e34af213c77d34b7db2fd12a-d4b6j17.jpg
+  teaser: /assets/images/cowboy-games/feature.jpg
+  overlay_image: /assets/images/cowboy-games/feature.jpg
 excerpt: The Cedarwood Home for the Elderly stood at the end of a dead-end street in a rotting borough of a dying town.
 tags:
   - grounded
@@ -11,9 +11,17 @@ tags:
   - melancholy
   - revised
 revised: 2026-02-20
-feature: /assets/images/cowboy-games/c6628979e34af213c77d34b7db2fd12a-d4b6j17.jpg
-image_type: "unknown"
-image_status: "unresolved"
+feature: /assets/images/cowboy-games/feature.jpg
+image: /assets/images/cowboy-games/feature.jpg
+image_alt: "A worn pair of cowboy boots, in black and white"
+image_type: "photo"
+image_status: "verified"
+image_creator: "Alexas_Fotos"
+image_creator_url: "https://pixabay.com/users/Alexas_Fotos-686414/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/cowboy-boots-boots-leather-boots-9914765/"
+image_license: "Pixabay Content License"
+image_license_url: "https://pixabay.com/service/license-summary/"
 ---
 # Cowboy Games
 

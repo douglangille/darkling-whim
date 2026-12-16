@@ -2,8 +2,8 @@
 title: Helter Swelter
 date: 2014-03-11 08:00:00 -0400
 header:
-  teaser: /assets/images/helter-swelter/twenty_two_degrees___the_icy_swelter_by_dacyanwaffle123-d52czmu.jpg
-  overlay_image: /assets/images/helter-swelter/twenty_two_degrees___the_icy_swelter_by_dacyanwaffle123-d52czmu.jpg
+  teaser: /assets/images/helter-swelter/feature.jpg
+  overlay_image: /assets/images/helter-swelter/feature.jpg
 excerpt: Caveat Emptor.
 tags:
   - grounded
@@ -11,15 +11,17 @@ tags:
   - wit
   - revised
 revised: 2026-04-03
-feature: /assets/images/helter-swelter/twenty_two_degrees___the_icy_swelter_by_dacyanwaffle123-d52czmu.jpg
+feature: /assets/images/helter-swelter/feature.jpg
+image: /assets/images/helter-swelter/feature.jpg
+image_alt: "Old cars parked on grass in low sun"
 image_type: "photo"
 image_status: "verified"
-image_title: "Twenty-Two Degrees - The Icy Swelter"
-image_creator: "DaCyanWaffle123"
-image_creator_url: "https://www.deviantart.com/dacyanwaffle123"
-image_source: "DeviantArt"
-image_source_url: "https://www.deviantart.com/dacyanwaffle123/art/x-306296166"
-image_license: "All rights reserved"
+image_creator: "AyşegülAytören"
+image_creator_url: "https://pixabay.com/users/Ay%C5%9Feg%C3%BClAyt%C3%B6ren-21217208/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/antalya-vehicles-cars-scrapyard-7213019/"
+image_license: "Pixabay Content License"
+image_license_url: "https://pixabay.com/service/license-summary/"
 ---
 # Helter Swelter
 

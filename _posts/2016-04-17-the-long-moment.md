@@ -12,10 +12,13 @@ tags:
   - intimacy
   - tension
 feature: /assets/images/the-long-moment/e837b8062df4063ecd0b470de7444e90fe76e6d31db110409df2c7_1280_kiss.png
-image_type: "photo"
-image_status: "inferred"
+image_type: "art"
+image_status: "verified"
+image_creator: "OpenClipart-Vectors"
+image_creator_url: "https://pixabay.com/users/OpenClipart-Vectors-30363/"
 image_source: "Pixabay"
-image_license: "CC0 (Pixabay terms before 2019)"
+image_source_url: "https://pixabay.com/vectors/kiss-kissing-love-retro-people-1299507/"
+image_license: "CC0"
 image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # The Long Moment

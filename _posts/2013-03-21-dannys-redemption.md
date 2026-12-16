@@ -3,16 +3,24 @@ title: Danny's Redemption
 date: 2013-03-21 08:00:00 -0400
 excerpt: A sharp breeze stirred up the gutter dirt as Danny crossed the otherwise motionless street.
 header:
-  teaser: /assets/images/dannys-redemption/6f9ed9b8c740fbab381ffde33d22b056.jpg
-  overlay_image: /assets/images/dannys-redemption/6f9ed9b8c740fbab381ffde33d22b056.jpg
+  teaser: /assets/images/dannys-redemption/feature.jpg
+  overlay_image: /assets/images/dannys-redemption/feature.jpg
 tags:
   - speculative
   - intimacy
   - tension
-feature: /assets/images/dannys-redemption/6f9ed9b8c740fbab381ffde33d22b056.jpg
+feature: /assets/images/dannys-redemption/feature.jpg
 feature_y: 50.0%
-image_type: "unknown"
-image_status: "unresolved"
+image: /assets/images/dannys-redemption/feature.jpg
+image_alt: "A dark alley lit by a single lamp"
+image_type: "photo"
+image_status: "verified"
+image_creator: "Burak Argun"
+image_creator_url: "https://www.pexels.com/@burak-argun-386428941"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/a-dark-narrow-alley-in-a-city-at-night-22880023/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # Danny's Redemption
 

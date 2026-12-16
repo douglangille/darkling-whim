@@ -12,10 +12,12 @@ tags:
   - tension
 feature: /assets/images/frannie-takes-the-train/handcuffs-219261.jpg
 image_type: "photo"
-image_status: "inferred"
+image_status: "verified"
+image_creator: "JodyDellDavis"
+image_creator_url: "https://pixabay.com/users/JodyDellDavis-28951/"
 image_source: "Pixabay"
-image_source_url: "https://pixabay.com/photos/id-219261/"
-image_license: "CC0 (Pixabay terms before 2019)"
+image_source_url: "https://pixabay.com/photos/handcuffs-jail-prison-crime-219261/"
+image_license: "CC0"
 image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Frannie Takes the Train

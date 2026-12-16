@@ -13,9 +13,12 @@ tags:
   - melancholy
 feature: /assets/images/before-dinner/ee34b20728e91c72d252440dee4a5b97e771e6d518b2134394_1280_dinner.jpg
 image_type: "photo"
-image_status: "inferred"
+image_status: "verified"
+image_creator: "PublicDomainPictures"
+image_creator_url: "https://pixabay.com/users/PublicDomainPictures-14/"
 image_source: "Pixabay"
-image_license: "CC0 (Pixabay terms before 2019)"
+image_source_url: "https://pixabay.com/photos/wine-glass-table-restaurant-cutlery-71380/"
+image_license: "CC0"
 image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Before Dinner

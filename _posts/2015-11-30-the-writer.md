@@ -3,20 +3,25 @@ title: The Writer
 date: 2015-11-30 08:00:00 -0400
 header:
   overlay_filter: "0.5"
-  overlay_image: /assets/images/the-writer/8226570181_e9e2fde4fd_writer.jpg
-  teaser: /assets/images/the-writer/8226570181_e9e2fde4fd_writer.jpg
+  overlay_image: /assets/images/the-writer/feature.jpg
+  teaser: /assets/images/the-writer/feature.jpg
 categories: []
 tags:
   - grounded
   - kith-kin
   - wit
 excerpt: Doug leans back in his Lazyboy and stretches his arms over his head with laced fingers.
-feature: /assets/images/the-writer/8226570181_e9e2fde4fd_writer.jpg
+feature: /assets/images/the-writer/feature.jpg
+image: /assets/images/the-writer/feature.jpg
+image_alt: "An old typewriter beside a lamp and an armchair"
 image_type: "photo"
-image_status: "unresolved"
-image_creator: "kbowenwriter"
-image_source: "Flickr"
-image_source_url: "http://www.flickr.com/photos/83166036@N02/8226570181"
+image_status: "verified"
+image_creator: "Bru-nO"
+image_creator_url: "https://pixabay.com/users/Bru-nO-1161770/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/typewriter-technology-write-letter-2939202/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # The Writer
 

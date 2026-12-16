@@ -3,19 +3,24 @@ title: Unreal World
 date: 2014-02-12 08:00:00 -0400
 excerpt: School wasn't working for me.
 header:
-  teaser: /assets/images/unreal-world/holding_hands_by_xperianceART.jpg
-  overlay_image: /assets/images/unreal-world/holding_hands_by_xperianceART.jpg
+  teaser: /assets/images/unreal-world/feature.jpg
+  overlay_image: /assets/images/unreal-world/feature.jpg
 categories: []
 tags:
   - grounded
   - intimacy
   - melancholy
-feature: /assets/images/unreal-world/holding_hands_by_xperianceART.jpg
+feature: /assets/images/unreal-world/feature.jpg
+image: /assets/images/unreal-world/feature.jpg
+image_alt: "A couple seen from behind, walking hand in hand by the water"
 image_type: "photo"
-image_status: "inferred"
-image_creator: "xperianceART"
-image_creator_url: "https://www.deviantart.com/xperianceart"
-image_source: "DeviantArt"
+image_status: "verified"
+image_creator: "Uday Ahir"
+image_creator_url: "https://www.pexels.com/@aumgraphy"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/couple-walking-hand-in-hand-by-the-lake-at-sunset-38606526/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # Unreal World
 

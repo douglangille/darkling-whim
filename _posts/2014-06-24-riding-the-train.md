@@ -3,19 +3,24 @@ title: Riding the Train
 date: 2014-06-24 08:00:00 -0400
 excerpt: Riding the hover train this time of night always made me sleepy.
 header:
-  teaser: /assets/images/riding-the-train/subway_car_by_paupah.jpg
-  overlay_image: /assets/images/riding-the-train/subway_car_by_paupah.jpg
+  teaser: /assets/images/riding-the-train/feature.jpg
+  overlay_image: /assets/images/riding-the-train/feature.jpg
 categories: []
 tags:
   - speculative
   - intimacy
   - tension
-feature: /assets/images/riding-the-train/subway_car_by_paupah.jpg
+feature: /assets/images/riding-the-train/feature.jpg
+image: /assets/images/riding-the-train/feature.jpg
+image_alt: "An empty subway car at night"
 image_type: "photo"
-image_status: "inferred"
-image_creator: "paupah"
-image_creator_url: "https://www.deviantart.com/paupah"
-image_source: "DeviantArt"
+image_status: "verified"
+image_creator: "Doğan Alpaslan  Demir"
+image_creator_url: "https://www.pexels.com/@izafi"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/empty-izmir-metro-train-interior-view-41009851/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # Riding the Train
 

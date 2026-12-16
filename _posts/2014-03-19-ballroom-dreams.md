@@ -11,10 +11,13 @@ tags:
   - intimacy
   - melancholy
 feature: /assets/images/ballroom-dreams/ea34b1072df31c3e81584d04ee44408be273e7d61ab6164594f9_640_masquerade.png
-image_type: "photo"
-image_status: "inferred"
+image_type: "art"
+image_status: "verified"
+image_creator: "Clker-Free-Vector-Images"
+image_creator_url: "https://pixabay.com/users/Clker-Free-Vector-Images-3736/"
 image_source: "Pixabay"
-image_license: "CC0 (Pixabay terms before 2019)"
+image_source_url: "https://pixabay.com/vectors/mask-carnival-masquerade-costume-310857/"
+image_license: "CC0"
 image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Ballroom Dreams

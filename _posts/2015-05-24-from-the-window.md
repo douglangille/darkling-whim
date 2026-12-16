@@ -2,8 +2,8 @@
 title: From the Window
 date: 2015-05-24 08:00:00 -0400
 header:
-  overlay_image: /assets/images/from-the-window/IMG_0342.jpg
-  teaser: /assets/images/from-the-window/IMG_0342.jpg
+  overlay_image: /assets/images/from-the-window/feature.jpg
+  teaser: /assets/images/from-the-window/feature.jpg
 excerpt: Elvis had left the building.
 revised: 2026-03-14
 tags:
@@ -11,9 +11,17 @@ tags:
   - kith-kin
   - wit
   - revised
-feature: /assets/images/from-the-window/IMG_0342.jpg
-image_type: "unknown"
-image_status: "unresolved"
+feature: /assets/images/from-the-window/feature.jpg
+image: /assets/images/from-the-window/feature.jpg
+image_alt: "A yellow ambulance parked outside a building with its back doors open"
+image_type: "photo"
+image_status: "verified"
+image_creator: "Mikhail Nilov"
+image_creator_url: "https://www.pexels.com/@mikhail-nilov"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/yellow-ambulance-car-28123711/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # From the Window
 

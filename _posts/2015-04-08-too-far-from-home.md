@@ -12,10 +12,12 @@ tags:
   - tension
 feature: /assets/images/too-far-from-home/target-659025.jpg
 image_type: "photo"
-image_status: "inferred"
+image_status: "verified"
+image_creator: "Dieter_G"
+image_creator_url: "https://pixabay.com/users/Dieter_G-359839/"
 image_source: "Pixabay"
-image_source_url: "https://pixabay.com/photos/id-659025/"
-image_license: "CC0 (Pixabay terms before 2019)"
+image_source_url: "https://pixabay.com/photos/target-goal-darts-throw-sports-659025/"
+image_license: "CC0"
 image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Too Far from Home

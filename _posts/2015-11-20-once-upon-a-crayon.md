@@ -12,10 +12,12 @@ header:
   overlay_image: /assets/images/once-upon-a-crayon/9403909030_1557ce54bd_crayon.jpg
 feature: /assets/images/once-upon-a-crayon/9403909030_1557ce54bd_crayon.jpg
 image_type: "photo"
-image_status: "unresolved"
+image_status: "verified"
 image_creator: "guymoll"
 image_source: "Flickr"
 image_source_url: "http://www.flickr.com/photos/73318272@N00/9403909030"
+image_license: "CC BY 2.0"
+image_license_url: "https://creativecommons.org/licenses/by/2.0/"
 ---
 # Once Upon a Crayon
 

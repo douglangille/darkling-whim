@@ -3,19 +3,24 @@ title: Barbecue No More
 date: 2015-08-24 08:00:00 -0400
 excerpt: Steak was supposed to be on sale.
 header:
-  teaser: /assets/images/barbecue-no-more/14407329792_5240b7ed7a_b.jpg
-  overlay_image: /assets/images/barbecue-no-more/14407329792_5240b7ed7a_b.jpg
+  teaser: /assets/images/barbecue-no-more/feature.jpg
+  overlay_image: /assets/images/barbecue-no-more/feature.jpg
 categories: []
 tags:
   - speculative
   - solitude
   - wit
-feature: /assets/images/barbecue-no-more/14407329792_5240b7ed7a_b.jpg
+feature: /assets/images/barbecue-no-more/feature.jpg
+image: /assets/images/barbecue-no-more/feature.jpg
+image_alt: "A closed kettle barbecue on a patio"
 image_type: "photo"
-image_status: "unresolved"
-image_creator: "Darren Flinders"
-image_source: "Flickr"
-image_source_url: "http://www.flickr.com/photos/21308854@N04/14407329792"
+image_status: "verified"
+image_creator: "Rasa Kasparaviciene"
+image_creator_url: "https://www.pexels.com/@rasa-kasparaviciene-76506446"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/black-kettle-grill-8704464/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # Barbecue No More
 

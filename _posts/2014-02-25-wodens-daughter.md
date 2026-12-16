@@ -3,22 +3,24 @@ title: Woden's Daughter
 date: 2014-02-25 08:00:00 -0400
 excerpt: The Allfather's daughter, shame of Asgard, fled the Great Hall and made her way through the wood to the cliff-side.
 header:
-  teaser: /assets/images/wodens-daughter/precipice_by_machelko.jpg
-  overlay_image: /assets/images/wodens-daughter/precipice_by_machelko.jpg
+  teaser: /assets/images/wodens-daughter/feature.jpg
+  overlay_image: /assets/images/wodens-daughter/feature.jpg
 categories: []
 tags:
   - speculative
   - intimacy
   - melancholy
-feature: /assets/images/wodens-daughter/precipice_by_machelko.jpg
-image_type: "art"
+feature: /assets/images/wodens-daughter/feature.jpg
+image: /assets/images/wodens-daughter/feature.jpg
+image_alt: "A dark headland above a night sea"
+image_type: "photo"
 image_status: "verified"
-image_title: "Precipice"
-image_creator: "Machelko"
-image_creator_url: "https://www.deviantart.com/machelko"
-image_source: "DeviantArt"
-image_source_url: "https://www.deviantart.com/machelko/art/Precipice-97288424"
-image_license: "All rights reserved"
+image_creator: "Limonovich"
+image_creator_url: "https://www.pexels.com/@limonovich-70200617"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/mountains-near-body-of-water-9212611/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # Woden's Daughter
 

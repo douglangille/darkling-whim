@@ -3,20 +3,25 @@ title: Newly Freed
 date: 2014-12-15 08:00:00 -0400
 excerpt: thin glaze on puddles
 header:
-  teaser: /assets/images/newly-freed/16679994001_e322a3ab83_b.jpg
-  overlay_image: /assets/images/newly-freed/16679994001_e322a3ab83_b.jpg
+  teaser: /assets/images/newly-freed/feature.jpg
+  overlay_image: /assets/images/newly-freed/feature.jpg
 categories: []
 tags:
   - grounded
   - kith-kin
   - melancholy
   - poetry
-feature: /assets/images/newly-freed/16679994001_e322a3ab83_b.jpg
+feature: /assets/images/newly-freed/feature.jpg
+image: /assets/images/newly-freed/feature.jpg
+image_alt: "A gate standing open in a chain link fence"
 image_type: "photo"
-image_status: "unresolved"
-image_creator: "final gather"
-image_source: "Flickr"
-image_source_url: "http://www.flickr.com/photos/23629083@N03/16679994001"
+image_status: "verified"
+image_creator: "Francesco Ungaro"
+image_creator_url: "https://www.pexels.com/@francesco-ungaro"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/metal-net-fence-in-countryside-in-sunlight-5592616/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # Newly Freed
 

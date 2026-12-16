@@ -13,10 +13,12 @@ tags:
 published: true
 feature: /assets/images/tough-it-out/3789200908_9dbf327800_scrape.jpg
 image_type: "photo"
-image_status: "unresolved"
+image_status: "verified"
 image_creator: "jesse.millan"
 image_source: "Flickr"
 image_source_url: "http://www.flickr.com/photos/7108389@N05/3789200908"
+image_license: "CC BY 2.0"
+image_license_url: "https://creativecommons.org/licenses/by/2.0/"
 ---
 # Tough It Out
 

@@ -12,9 +12,12 @@ tags:
   - tension
 feature: /assets/images/playing-with-fire/ef32b80a2bfd1c3e81584d04ee44408be273e7d61fb910429df3_640_lighter-flame.jpg
 image_type: "photo"
-image_status: "inferred"
+image_status: "verified"
+image_creator: "AndreasGramer"
+image_creator_url: "https://pixabay.com/users/AndreasGramer-855102/"
 image_source: "Pixabay"
-image_license: "CC0 (Pixabay terms before 2019)"
+image_source_url: "https://pixabay.com/photos/fire-lighter-zippo-flame-679539/"
+image_license: "CC0"
 image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Playing with Fire

@@ -12,10 +12,12 @@ tags:
   - melancholy
 feature: /assets/images/one-last-letter/nj-321381.jpg
 image_type: "photo"
-image_status: "inferred"
+image_status: "verified"
+image_creator: "bones64"
+image_creator_url: "https://pixabay.com/users/bones64-219712/"
 image_source: "Pixabay"
-image_source_url: "https://pixabay.com/photos/id-321381/"
-image_license: "CC0 (Pixabay terms before 2019)"
+image_source_url: "https://pixabay.com/photos/nj-winter-shadows-snow-sunlight-321381/"
+image_license: "CC0"
 image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # One Last Letter

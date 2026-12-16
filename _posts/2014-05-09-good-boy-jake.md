@@ -3,20 +3,25 @@ title: Good Boy, Jake
 date: 2014-05-09 08:00:00 -0400
 excerpt: Rod in hand, I went to the lake
 header:
-  teaser: /assets/images/good-boy-jake/32221740_530a3d192c_b.jpg
-  overlay_image: /assets/images/good-boy-jake/32221740_530a3d192c_b.jpg
+  teaser: /assets/images/good-boy-jake/feature.jpg
+  overlay_image: /assets/images/good-boy-jake/feature.jpg
 categories: []
 tags:
   - speculative
   - kith-kin
   - wit
   - poetry
-feature: /assets/images/good-boy-jake/32221740_530a3d192c_b.jpg
+feature: /assets/images/good-boy-jake/feature.jpg
+image: /assets/images/good-boy-jake/feature.jpg
+image_alt: "Two dogs sitting by a slatted door, seen from behind"
 image_type: "photo"
-image_status: "unresolved"
-image_creator: "mrpattersonsir"
-image_source: "Flickr"
-image_source_url: "http://www.flickr.com/photos/51035609472@N01/32221740"
+image_status: "verified"
+image_creator: "Ayyeee Ayyeee"
+image_creator_url: "https://www.pexels.com/@ayyeee-ayyeee-434363205"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/silhouetted-dogs-looking-out-through-doorway-36802178/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # Good Boy, Jake
 

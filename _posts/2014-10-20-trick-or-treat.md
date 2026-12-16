@@ -13,9 +13,12 @@ tags:
   - poetry
 feature: /assets/images/trick-or-treat/ec3cb80a2af51c3e81584d04ee44408be273e7d119b3174792f8_640_baking.jpg
 image_type: "photo"
-image_status: "inferred"
+image_status: "verified"
+image_creator: "markusspiske"
+image_creator_url: "https://pixabay.com/users/markusspiske-670330/"
 image_source: "Pixabay"
-image_license: "CC0 (Pixabay terms before 2019)"
+image_source_url: "https://pixabay.com/photos/bake-butter-flour-pile-599521/"
+image_license: "CC0"
 image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Trick or Treat

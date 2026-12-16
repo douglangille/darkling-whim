@@ -13,10 +13,12 @@ tags:
   - haley
 feature: /assets/images/eddies-decision/2659024416_ee3d2e1a87_b.jpg
 image_type: "photo"
-image_status: "unresolved"
+image_status: "verified"
 image_creator: "gaelx"
 image_source: "Flickr"
 image_source_url: "http://www.flickr.com/photos/7574080@N08/2659024416"
+image_license: "CC BY-SA 2.0"
+image_license_url: "https://creativecommons.org/licenses/by-sa/2.0/"
 ---
 # Eddie's Decision
 

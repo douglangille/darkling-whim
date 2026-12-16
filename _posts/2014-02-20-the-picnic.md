@@ -3,23 +3,25 @@ title: The Picnic
 date: 2014-02-20 08:00:00 -0400
 excerpt: "*If you go down in the woods today, you're sure of a big surprise."
 header:
-  teaser: /assets/images/the-picnic/Hole_y_Tree_by_flurrynight.jpg
-  overlay_image: /assets/images/the-picnic/Hole_y_Tree_by_flurrynight.jpg
+  teaser: /assets/images/the-picnic/feature.jpg
+  overlay_image: /assets/images/the-picnic/feature.jpg
 categories: []
 tags:
   - dark
   - solitude
   - eerie
   - poetry
-feature: /assets/images/the-picnic/Hole_y_Tree_by_flurrynight.jpg
+feature: /assets/images/the-picnic/feature.jpg
+image: /assets/images/the-picnic/feature.jpg
+image_alt: "A dark hollow in an old tree trunk"
 image_type: "photo"
 image_status: "verified"
-image_title: "Hole-y Tree"
-image_creator: "flurrynight"
-image_creator_url: "https://www.deviantart.com/flurrynight"
-image_source: "DeviantArt"
-image_source_url: "https://www.deviantart.com/flurrynight/art/Hole-y-Tree-37603231"
-image_license: "All rights reserved"
+image_creator: "Kamil Zubrzycki"
+image_creator_url: "https://www.pexels.com/@kamilzubrzycki"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/green-tree-at-daytime-1101003/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # The Picnic
 

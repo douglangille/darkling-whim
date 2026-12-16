@@ -12,10 +12,12 @@ tags:
   - tension
 feature: /assets/images/tommy-and-jamie/4229023687_dde8b6962e_b_mittens.jpg
 image_type: "photo"
-image_status: "unresolved"
+image_status: "verified"
 image_creator: "Pink Sherbet Photography"
 image_source: "Flickr"
 image_source_url: "http://www.flickr.com/photos/40645538@N00/4229023687"
+image_license: "CC BY 2.0"
+image_license_url: "https://creativecommons.org/licenses/by/2.0/"
 ---
 # Tommy and Jamie
 

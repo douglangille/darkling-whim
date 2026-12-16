@@ -12,9 +12,12 @@ tags:
   - tension
 feature: /assets/images/haley-meets-jimmy/cd2aae9125f56d89_640_bar-beer.jpg
 image_type: "photo"
-image_status: "inferred"
+image_status: "verified"
+image_creator: "abruellmann"
+image_creator_url: "https://pixabay.com/users/abruellmann-80732/"
 image_source: "Pixabay"
-image_license: "CC0 (Pixabay terms before 2019)"
+image_source_url: "https://pixabay.com/photos/beer-tap-brewery-bottle-203855/"
+image_license: "CC0"
 image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Haley Meets Jimmy

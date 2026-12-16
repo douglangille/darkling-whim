@@ -12,10 +12,12 @@ tags:
   - tension
 feature: /assets/images/whats-a-dwaithelord/5416798747_0095e81ffe_evil-fairy.jpg
 image_type: "photo"
-image_status: "unresolved"
+image_status: "verified"
 image_creator: "garlandcannon"
 image_source: "Flickr"
 image_source_url: "http://www.flickr.com/photos/12596956@N06/5416798747"
+image_license: "CC BY-SA 2.0"
+image_license_url: "https://creativecommons.org/licenses/by-sa/2.0/"
 ---
 # What's a Dwaithelord?
 

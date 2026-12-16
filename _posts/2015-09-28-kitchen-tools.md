@@ -13,10 +13,12 @@ tags:
   - haley
 feature: /assets/images/kitchen-tools/9464995143_626fb980cd_b.jpg
 image_type: "photo"
-image_status: "unresolved"
+image_status: "verified"
 image_creator: "poppet with a camera"
 image_source: "Flickr"
 image_source_url: "http://www.flickr.com/photos/30070299@N06/9464995143"
+image_license: "CC BY 2.0"
+image_license_url: "https://creativecommons.org/licenses/by/2.0/"
 ---
 # Kitchen Tools
 

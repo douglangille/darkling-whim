@@ -13,10 +13,12 @@ tags:
   - haley
 feature: /assets/images/haley-burning/match-268526.jpg
 image_type: "photo"
-image_status: "inferred"
+image_status: "verified"
+image_creator: "markito"
+image_creator_url: "https://pixabay.com/users/markito-70613/"
 image_source: "Pixabay"
-image_source_url: "https://pixabay.com/photos/id-268526/"
-image_license: "CC0 (Pixabay terms before 2019)"
+image_source_url: "https://pixabay.com/photos/match-sulfur-black-fire-flame-268526/"
+image_license: "CC0"
 image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Haley Burning

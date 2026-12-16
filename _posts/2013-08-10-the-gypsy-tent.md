@@ -3,21 +3,25 @@ title: The Gypsy Tent
 date: 2013-08-10 08:00:00 -0400
 excerpt: I wandered through the county fair
 header:
-  teaser: /assets/images/the-gypsy-tent/light_in_a_gypsy_tent_by_fissionvision-d4ew8s9.jpg
-  overlay_image: /assets/images/the-gypsy-tent/light_in_a_gypsy_tent_by_fissionvision-d4ew8s9.jpg
+  teaser: /assets/images/the-gypsy-tent/feature.jpg
+  overlay_image: /assets/images/the-gypsy-tent/feature.jpg
 categories: []
 tags:
   - speculative
   - solitude
   - eerie
   - poetry
-feature: /assets/images/the-gypsy-tent/light_in_a_gypsy_tent_by_fissionvision-d4ew8s9.jpg
+feature: /assets/images/the-gypsy-tent/feature.jpg
+image: /assets/images/the-gypsy-tent/feature.jpg
+image_alt: "A striped circus tent peak with a ferris wheel behind it"
 image_type: "photo"
-image_status: "inferred"
-image_creator: "FissionVision"
-image_creator_url: "https://www.deviantart.com/fissionvision"
-image_source: "DeviantArt"
-image_source_url: "http://www.deviantart.com/art/Light-in-a-Gypsy-Tent-266883705"
+image_status: "verified"
+image_creator: "mark david cinense"
+image_creator_url: "https://www.pexels.com/@mark-david-cinense-1809381292"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/a-circus-tent-with-a-blue-and-white-striped-tent-28359585/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # The Gypsy Tent
 

@@ -12,10 +12,12 @@ tags:
   - wit
 feature: /assets/images/buckethead/stethoscope-448614_1280.jpg
 image_type: "photo"
-image_status: "inferred"
+image_status: "verified"
+image_creator: "HolgersFotografie"
+image_creator_url: "https://pixabay.com/users/HolgersFotografie-47038/"
 image_source: "Pixabay"
-image_source_url: "https://pixabay.com/photos/id-448614/"
-image_license: "CC0 (Pixabay terms before 2019)"
+image_source_url: "https://pixabay.com/photos/stethoscope-medicine-doctor-medical-448614/"
+image_license: "CC0"
 image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Buckethead

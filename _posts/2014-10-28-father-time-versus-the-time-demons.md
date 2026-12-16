@@ -3,16 +3,24 @@ title: Father Time Versus the Time Demons
 date: 2014-10-28 08:00:00 -0400
 excerpt: '"Wake up, you idiot.'
 header:
-  teaser: /assets/images/father-time-versus-the-time-demons/20141022_003057000_iOS.jpg
-  overlay_image: /assets/images/father-time-versus-the-time-demons/20141022_003057000_iOS.jpg
+  teaser: /assets/images/father-time-versus-the-time-demons/feature.jpg
+  overlay_image: /assets/images/father-time-versus-the-time-demons/feature.jpg
 categories: []
 tags:
   - speculative
   - solitude
   - tension
-feature: /assets/images/father-time-versus-the-time-demons/20141022_003057000_iOS.jpg
-image_type: "unknown"
-image_status: "unresolved"
+feature: /assets/images/father-time-versus-the-time-demons/feature.jpg
+image: /assets/images/father-time-versus-the-time-demons/feature.jpg
+image_alt: "An hourglass, a skull and an old book in the dark"
+image_type: "art"
+image_status: "verified"
+image_creator: "8385"
+image_creator_url: "https://pixabay.com/users/8385-8385/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/illustrations/mortality-skull-and-crossbones-401222/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Father Time Versus the Time Demons
 

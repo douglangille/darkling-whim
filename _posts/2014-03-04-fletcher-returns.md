@@ -3,19 +3,24 @@ title: Fletcher Returns
 date: 2014-03-04 08:00:00 -0400
 excerpt: Carol Bannister placed the breakfast tray in front of her Aunt Jessica and stood staring out the window at the autumn leaves swirling about the grounds.
 header:
-  teaser: /assets/images/fletcher-returns/Leaves_on_the_grass_1_by_spoii.jpg
-  overlay_image: /assets/images/fletcher-returns/Leaves_on_the_grass_1_by_spoii.jpg
+  teaser: /assets/images/fletcher-returns/feature.jpg
+  overlay_image: /assets/images/fletcher-returns/feature.jpg
 categories: []
 tags:
   - grounded
   - kith-kin
   - tension
-feature: /assets/images/fletcher-returns/Leaves_on_the_grass_1_by_spoii.jpg
+feature: /assets/images/fletcher-returns/feature.jpg
+image: /assets/images/fletcher-returns/feature.jpg
+image_alt: "Autumn leaves seen through an old window"
 image_type: "photo"
-image_status: "inferred"
-image_creator: "spoii"
-image_creator_url: "https://www.deviantart.com/spoii"
-image_source: "DeviantArt"
+image_status: "verified"
+image_creator: "Elena Golovchenko"
+image_creator_url: "https://www.pexels.com/@elgolovchenko"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/autumn-trees-behind-house-window-8111616/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # Fletcher Returns
 

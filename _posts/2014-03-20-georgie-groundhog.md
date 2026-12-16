@@ -12,10 +12,12 @@ tags:
   - wit
 feature: /assets/images/georgie-groundhog/7420708952_0c90eb0fea_b.jpg
 image_type: "photo"
-image_status: "unresolved"
+image_status: "verified"
 image_creator: "Glyn Lowe Photoworks."
 image_source: "Flickr"
 image_source_url: "http://www.flickr.com/photos/65354164@N02/7420708952"
+image_license: "CC BY 2.0"
+image_license_url: "https://creativecommons.org/licenses/by/2.0/"
 ---
 # Georgie Groundhog
 

@@ -3,18 +3,25 @@ title: A Quiet Ride
 date: 2016-01-25 08:00:00 -0400
 excerpt: "\"I'd love to, babe, but my phone's just about out of juice!"
 header:
-  teaser: /assets/images/a-quiet-ride/14831550395_83c957fbd8_tire-gravel.jpg
-  overlay_image: /assets/images/a-quiet-ride/14831550395_83c957fbd8_tire-gravel.jpg
+  teaser: /assets/images/a-quiet-ride/feature.jpg
+  overlay_image: /assets/images/a-quiet-ride/feature.jpg
   caption: "Photo credit: [dave_7](http://www.flickr.com/photos/21612624@N00/14831550395)"
 categories: []
 tags:
   - grounded
   - solitude
   - tension
-feature: /assets/images/a-quiet-ride/14831550395_83c957fbd8_tire-gravel.jpg
+feature: /assets/images/a-quiet-ride/feature.jpg
+image: /assets/images/a-quiet-ride/feature.jpg
+image_alt: "The empty front seats of a car at night"
 image_type: "photo"
-image_status: "unresolved"
-image_source: "Flickr"
+image_status: "verified"
+image_creator: "cottonbro studio"
+image_creator_url: "https://www.pexels.com/@cottonbro"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/seats-with-headrest-inside-a-vehicle-8387437/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # A Quiet Ride
 

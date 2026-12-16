@@ -3,19 +3,24 @@ title: In the Eye of the Sandstorm
 date: 2014-06-30 08:00:00 -0400
 excerpt: A gust of wind stirred up the dust of the deserted street.
 header:
-  teaser: /assets/images/in-the-eye-of-the-sandstorm/Desert_Storm_by_Araken_Starway.jpg
-  overlay_image: /assets/images/in-the-eye-of-the-sandstorm/Desert_Storm_by_Araken_Starway.jpg
+  teaser: /assets/images/in-the-eye-of-the-sandstorm/feature.jpg
+  overlay_image: /assets/images/in-the-eye-of-the-sandstorm/feature.jpg
 categories: []
 tags:
   - dark
   - kith-kin
   - melancholy
-feature: /assets/images/in-the-eye-of-the-sandstorm/Desert_Storm_by_Araken_Starway.jpg
+feature: /assets/images/in-the-eye-of-the-sandstorm/feature.jpg
+image: /assets/images/in-the-eye-of-the-sandstorm/feature.jpg
+image_alt: "Dust and grit blowing across a desert road below mountains"
 image_type: "photo"
-image_status: "inferred"
-image_creator: "Araken_Starway"
-image_creator_url: "https://www.deviantart.com/araken-starway"
-image_source: "DeviantArt"
+image_status: "verified"
+image_creator: "Tima Miroshnichenko"
+image_creator_url: "https://www.pexels.com/@tima-miroshnichenko"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/close-up-shot-of-sand-dust-from-drifting-5976943/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # In the Eye of the Sandstorm
 

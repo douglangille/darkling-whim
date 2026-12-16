@@ -12,11 +12,13 @@ tags:
   - wit
   - haley
 feature: /assets/images/another-z-in-the-fourth-wall/crime-64067_640.jpg
-image_type: "photo"
-image_status: "inferred"
+image_type: "art"
+image_status: "verified"
+image_creator: "geralt"
+image_creator_url: "https://pixabay.com/users/geralt-9301/"
 image_source: "Pixabay"
-image_source_url: "https://pixabay.com/photos/id-64067/"
-image_license: "CC0 (Pixabay terms before 2019)"
+image_source_url: "https://pixabay.com/illustrations/crime-criminal-murder-imprint-64067/"
+image_license: "CC0"
 image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Another Z in the Fourth Wall

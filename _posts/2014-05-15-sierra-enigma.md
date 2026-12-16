@@ -3,16 +3,24 @@ title: Sierra Enigma
 date: 2014-05-15 08:00:00 -0400
 excerpt: It's never been easy working in the same place where Mom died.
 header:
-  teaser: /assets/images/sierra-enigma/PartialHeterochromia.jpg
-  overlay_image: /assets/images/sierra-enigma/PartialHeterochromia.jpg
+  teaser: /assets/images/sierra-enigma/feature.jpg
+  overlay_image: /assets/images/sierra-enigma/feature.jpg
 categories: []
 tags:
   - grounded
   - solitude
   - tension
-feature: /assets/images/sierra-enigma/PartialHeterochromia.jpg
-image_type: "unknown"
-image_status: "unresolved"
+feature: /assets/images/sierra-enigma/feature.jpg
+image: /assets/images/sierra-enigma/feature.jpg
+image_alt: "A long, pale institutional corridor with a bench"
+image_type: "photo"
+image_status: "verified"
+image_creator: "Marcus Luu"
+image_creator_url: "https://www.pexels.com/@marcus"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/view-of-a-hallway-in-an-old-hospital-19435068/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # Sierra Enigma
 

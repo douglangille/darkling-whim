@@ -3,16 +3,24 @@ title: The Craftsman
 date: 2013-10-08 08:00:00 -0400
 excerpt: '"You see, Detective, I have a little problem with knives.'
 header:
-  teaser: /assets/images/the-craftsman/Collecting-Knives.jpg
-  overlay_image: /assets/images/the-craftsman/Collecting-Knives.jpg
+  teaser: /assets/images/the-craftsman/feature.jpg
+  overlay_image: /assets/images/the-craftsman/feature.jpg
 categories: []
 tags:
   - dark
   - solitude
   - tension
-feature: /assets/images/the-craftsman/Collecting-Knives.jpg
-image_type: "unknown"
-image_status: "unresolved"
+feature: /assets/images/the-craftsman/feature.jpg
+image: /assets/images/the-craftsman/feature.jpg
+image_alt: "An open folding knife on a wooden table"
+image_type: "photo"
+image_status: "verified"
+image_creator: "James Jeremy Beckers"
+image_creator_url: "https://www.pexels.com/@james-jeremy-beckers-10712"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/black-swiss-knife-20640100/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # The Craftsman
 

@@ -13,9 +13,12 @@ tags:
   - haley
 feature: /assets/images/haley-in-the-tank/447c7e97ca6778a6_1280_jail.jpg
 image_type: "photo"
-image_status: "inferred"
+image_status: "verified"
+image_creator: "Ichigo121212"
+image_creator_url: "https://pixabay.com/users/Ichigo121212-11728/"
 image_source: "Pixabay"
-image_license: "CC0 (Pixabay terms before 2019)"
+image_source_url: "https://pixabay.com/photos/prison-prison-cell-jail-crime-553836/"
+image_license: "CC0"
 image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Haley in the Tank

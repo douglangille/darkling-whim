@@ -12,10 +12,12 @@ tags:
   - wit
 feature: /assets/images/mouse-caper/food-bowl-281978_1280.jpg
 image_type: "photo"
-image_status: "inferred"
+image_status: "verified"
+image_creator: "kalhh"
+image_creator_url: "https://pixabay.com/users/kalhh-86169/"
 image_source: "Pixabay"
-image_source_url: "https://pixabay.com/photos/id-281978/"
-image_license: "CC0 (Pixabay terms before 2019)"
+image_source_url: "https://pixabay.com/photos/food-bowl-fressnapf-dog-food-281978/"
+image_license: "CC0"
 image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Mouse Caper

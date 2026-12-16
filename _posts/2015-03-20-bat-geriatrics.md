@@ -12,10 +12,12 @@ tags:
   - wit
 feature: /assets/images/bat-geriatrics/batman-532919_1280.jpg
 image_type: "photo"
-image_status: "inferred"
+image_status: "verified"
+image_creator: "ErikaWittlieb"
+image_creator_url: "https://pixabay.com/users/ErikaWittlieb-427626/"
 image_source: "Pixabay"
-image_source_url: "https://pixabay.com/photos/id-532919/"
-image_license: "CC0 (Pixabay terms before 2019)"
+image_source_url: "https://pixabay.com/photos/batman-superhero-toy-caped-532919/"
+image_license: "CC0"
 image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Bat Geriatrics

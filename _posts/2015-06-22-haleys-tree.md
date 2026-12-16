@@ -12,11 +12,13 @@ tags:
   - melancholy
   - haley
 feature: /assets/images/haleys-tree/night-sky-685736.jpg
-image_type: "photo"
-image_status: "inferred"
+image_type: "art"
+image_status: "verified"
+image_creator: "FotoEmotions"
+image_creator_url: "https://pixabay.com/users/FotoEmotions-872019/"
 image_source: "Pixabay"
-image_source_url: "https://pixabay.com/photos/id-685736/"
-image_license: "CC0 (Pixabay terms before 2019)"
+image_source_url: "https://pixabay.com/illustrations/night-sky-night-tree-deciduous-tree-685736/"
+image_license: "CC0"
 image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Haley's Tree

@@ -12,8 +12,11 @@ tags:
   - wit
   - poetry
 feature: /assets/images/mary-had-a-disgruntled-lamb/Disgruntled-Lamb.jpg
-image_type: "unknown"
-image_status: "unresolved"
+image_type: "art"
+image_status: "verified"
+image_creator: "Anisa A. Claire"
+image_source: "The Absur'd Coloring Activity Book for Adults: Feral Fairy Tales"
+image_source_url: "https://www.amazon.ca/Absurd-Coloring-Activity-Book-Adults/dp/1519621620"
 ---
 # Mary Had a Disgruntled Lamb
 

@@ -3,19 +3,24 @@ title: Dead Inside
 date: 2014-04-30 08:00:00 -0400
 excerpt: Eunice sat on the edge of her daughter's bed and stared out the window, the rustling of leaves muted by glass.
 header:
-  teaser: /assets/images/dead-inside/2539093647_fb775f496b_b.jpg
-  overlay_image: /assets/images/dead-inside/2539093647_fb775f496b_b.jpg
+  teaser: /assets/images/dead-inside/feature.jpg
+  overlay_image: /assets/images/dead-inside/feature.jpg
 categories: []
 tags:
   - grounded
   - solitude
   - eerie
-feature: /assets/images/dead-inside/2539093647_fb775f496b_b.jpg
+feature: /assets/images/dead-inside/feature.jpg
+image: /assets/images/dead-inside/feature.jpg
+image_alt: "A bare, abandoned room with one small window"
 image_type: "photo"
-image_status: "unresolved"
-image_creator: "Magic Madzik"
-image_source: "Flickr"
-image_source_url: "http://www.flickr.com/photos/22082809@N00/2539093647"
+image_status: "verified"
+image_creator: "FrankyFromGermany"
+image_creator_url: "https://pixabay.com/users/FrankyFromGermany-64960/"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/room-empty-abandoned-window-540833/"
+image_license: "CC0"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Dead Inside
 

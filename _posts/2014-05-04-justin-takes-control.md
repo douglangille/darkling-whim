@@ -3,22 +3,24 @@ title: Justin Takes Control
 date: 2014-05-04 08:00:00 -0400
 excerpt: Agent Justin Cayse left the bordello from the rear, having escaped his captor.
 header:
-  teaser: /assets/images/justin-takes-control/redlight_district_by_neuro_riviera-d2zmr1z.jpg
-  overlay_image: /assets/images/justin-takes-control/redlight_district_by_neuro_riviera-d2zmr1z.jpg
+  teaser: /assets/images/justin-takes-control/feature.jpg
+  overlay_image: /assets/images/justin-takes-control/feature.jpg
 categories: []
 tags:
   - grounded
   - intimacy
   - wit
-feature: /assets/images/justin-takes-control/redlight_district_by_neuro_riviera-d2zmr1z.jpg
+feature: /assets/images/justin-takes-control/feature.jpg
+image: /assets/images/justin-takes-control/feature.jpg
+image_alt: "A narrow street lit red and purple at night"
 image_type: "photo"
 image_status: "verified"
-image_title: "Redlight District"
-image_creator: "neuro-riviera"
-image_creator_url: "https://www.deviantart.com/neuro-riviera"
-image_source: "DeviantArt"
-image_source_url: "https://www.deviantart.com/neuro-riviera/art/x-180780407"
-image_license: "All rights reserved"
+image_creator: "Frank Rietsch"
+image_creator_url: "https://www.pexels.com/@frank-rietsch-135445060"
+image_source: "Pexels"
+image_source_url: "https://www.pexels.com/photo/vibrant-night-scene-on-grosse-freiheit-hamburg-30637803/"
+image_license: "Pexels License"
+image_license_url: "https://www.pexels.com/license/"
 ---
 # Justin Takes Control
 
