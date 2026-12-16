@@ -11,6 +11,11 @@ tags:
   - solitude
   - tension
 feature: /assets/images/haley-meets-jimmy/cd2aae9125f56d89_640_bar-beer.jpg
+image_type: "photo"
+image_status: "inferred"
+image_source: "Pixabay"
+image_license: "CC0 (Pixabay terms before 2019)"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Haley Meets Jimmy
 

@@ -11,6 +11,11 @@ header:
   teaser: /assets/images/once-upon-a-crayon/9403909030_1557ce54bd_crayon.jpg
   overlay_image: /assets/images/once-upon-a-crayon/9403909030_1557ce54bd_crayon.jpg
 feature: /assets/images/once-upon-a-crayon/9403909030_1557ce54bd_crayon.jpg
+image_type: "photo"
+image_status: "unresolved"
+image_creator: "guymoll"
+image_source: "Flickr"
+image_source_url: "http://www.flickr.com/photos/73318272@N00/9403909030"
 ---
 # Once Upon a Crayon
 
@@ -55,7 +60,5 @@ He removed his sword belt and soiled outer tunic. He would greet her not as a wa
 T.J. opened the door and entered. Her smile told him that winning her heart was not an option. He'd already lost his own to her.
 
 And they lived happily ever after.
-
-<small>Photo by <a href="http://www.flickr.com/photos/73318272@N00/9403909030">guymoll</a></small>
 
 ***NOTE: This story is featured in the adult colouring book, <a href="http://maniacalconfessions.com/coming-soon/">Feral Fairy Tales</a>.***

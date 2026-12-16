@@ -11,6 +11,8 @@ tags:
   - melancholy
   - haley
 feature: /assets/images/the-last-mercy/feature.png
+image_type: "ai"
+image_status: "inferred"
 ---
 # The Last Mercy
 

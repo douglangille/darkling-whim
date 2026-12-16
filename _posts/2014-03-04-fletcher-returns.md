@@ -11,6 +11,11 @@ tags:
   - kith-kin
   - tension
 feature: /assets/images/fletcher-returns/Leaves_on_the_grass_1_by_spoii.jpg
+image_type: "photo"
+image_status: "inferred"
+image_creator: "spoii"
+image_creator_url: "https://www.deviantart.com/spoii"
+image_source: "DeviantArt"
 ---
 # Fletcher Returns
 

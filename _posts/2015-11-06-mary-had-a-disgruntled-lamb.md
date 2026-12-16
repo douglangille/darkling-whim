@@ -12,6 +12,8 @@ tags:
   - wit
   - poetry
 feature: /assets/images/mary-had-a-disgruntled-lamb/Disgruntled-Lamb.jpg
+image_type: "unknown"
+image_status: "unresolved"
 ---
 # Mary Had a Disgruntled Lamb
 

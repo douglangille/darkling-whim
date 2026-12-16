@@ -10,6 +10,9 @@ header:
   teaser: /assets/images/the-lighter/feature.png
   overlay_image: /assets/images/the-lighter/feature.png
 feature: /assets/images/the-lighter/feature.png
+image_type: "ai"
+image_status: "verified"
+image_source: "OpenAI"
 ---
 # The Lighter
 

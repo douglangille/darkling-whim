@@ -11,6 +11,15 @@ tags:
   - kith-kin
   - wit
 feature: /assets/images/western-standoff/2227797968_278063879c_six-shooter.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "Moser's, Guns, Banjo's, and Mules at the Liverystable in East Tennessee around 1890"
+image_creator: "David C. Foster"
+image_creator_url: "https://www.flickr.com/photos/21734563@N04/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/21734563@N04/2227797968/"
+image_license: "CC BY-ND 2.0"
+image_license_url: "https://creativecommons.org/licenses/by-nd/2.0/"
 ---
 # Western Standoff
 
@@ -26,5 +35,3 @@ Billy: Ya rascally varmit, git back here!
  Tommy: Ouch! those things are hard as rocks!  
  Billy: Quit it, ya louse!  
  Davey: Maybe we should square this over some hooch...
-
-<small>Photo by <a href="http://www.flickr.com/photos/21734563@N04/2227797968">David C. Foster</a></small>

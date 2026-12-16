@@ -12,6 +12,15 @@ tags:
   - tension
   - haley
 feature: /assets/images/haleys-homecoming/7593788900_3eb3e6e0f7_small-town.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "small town series - penguin"
+image_creator: "lookseebynaomifenton"
+image_creator_url: "https://www.flickr.com/photos/nomesthenome/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/nomesthenome/7593788900/"
+image_license: "CC BY-ND 2.0"
+image_license_url: "https://creativecommons.org/licenses/by-nd/2.0/"
 ---
 # Haley's Homecoming
 
@@ -36,5 +45,3 @@ There were far more terrible things in this world now. My friend, he showed me w
 The door opened behind me, and I turned to face the intruder, hiding the knife behind my back. Not in the least surprised, I quietly waited, gauging what would happen next. Tactical assessment ruled my life these days; it was all tactics, all the time. Either that or die in hesitation. I waited patiently.
 
 "Welcome home, Haley."
-
-<small>Photo by <a href="http://www.flickr.com/photos/47577564@N00/14375997367">rottnapples</a></small>

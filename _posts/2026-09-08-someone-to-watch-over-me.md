@@ -10,6 +10,9 @@ tags:
   - solitude
   - tension
 feature: /assets/images/someone-to-watch-over-me/feature.png
+image_type: "ai"
+image_status: "verified"
+image_source: "OpenAI"
 ---
 # Someone to Watch Over Me
 

@@ -11,6 +11,8 @@ tags:
   - kith-kin
   - wit
 feature: /assets/images/a-gruff-patch/Three-Goats.jpg
+image_type: "unknown"
+image_status: "unresolved"
 ---
 # A Gruff Patch
 

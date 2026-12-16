@@ -12,6 +12,11 @@ tags:
   - intimacy
   - tension
 feature: /assets/images/the-long-moment/e837b8062df4063ecd0b470de7444e90fe76e6d31db110409df2c7_1280_kiss.png
+image_type: "photo"
+image_status: "inferred"
+image_source: "Pixabay"
+image_license: "CC0 (Pixabay terms before 2019)"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # The Long Moment
 

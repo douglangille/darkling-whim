@@ -13,6 +13,8 @@ tags:
   - eerie
   - poetry
 feature: /assets/images/the-bogeyman/RSS006.jpg
+image_type: "unknown"
+image_status: "unresolved"
 ---
 # The Bogeyman
 

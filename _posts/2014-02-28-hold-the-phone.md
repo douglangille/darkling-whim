@@ -11,6 +11,15 @@ tags:
   - solitude
   - tension
 feature: /assets/images/hold-the-phone/4940893730_ce74d18852_b.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "Day Two hundred and seven: It's nice to dream sometimes"
+image_creator: "Insulinde"
+image_creator_url: "https://www.flickr.com/photos/belkut/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/belkut/4940893730/"
+image_license: "CC BY-SA 2.0"
+image_license_url: "https://creativecommons.org/licenses/by-sa/2.0/"
 ---
 # Hold the Phone
 
@@ -33,5 +42,3 @@ feature: /assets/images/hold-the-phone/4940893730_ce74d18852_b.jpg
 "Oh, you won a trip all right. Just not the one you were expecting. Get packing. 10 minutes. Hurry."
 
 *click*
-
-<small>Photo by <a href="http://www.flickr.com/photos/22213891@N03/4940893730">Insulinde</a></small>

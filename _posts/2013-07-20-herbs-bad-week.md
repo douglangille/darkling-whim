@@ -11,6 +11,15 @@ tags:
   - solitude
   - wit
 feature: /assets/images/herbs-bad-week/5767025075_409bb987e0_b_noose.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "The true expression of self"
+image_creator: "Carsten Schertzer"
+image_creator_url: "https://www.flickr.com/photos/jonathanschertzer/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/jonathanschertzer/5767025075/"
+image_license: "CC BY 2.0"
+image_license_url: "https://creativecommons.org/licenses/by/2.0/"
 ---
 # Herb's Bad Week
 
@@ -45,5 +54,3 @@ Saturday morning, Herb woke at his desk with a start and panic. He slept through
 The following Monday morning was not terribly unlike any other. The staff arrived and went about their duties. Herb was notably absent. No one complained. It was a good day. Jane had to go to the supply room for some toner. The copier was out, no big deal. When she opened the door, she was greeted by a pair of fake leather shoes at eye-level and a foul stench.
 
 So long, Herb.
-
-<small>Photo by <a href="http://www.flickr.com/photos/36468300@N08/5767025075">Carsten Schertzer</a></small>

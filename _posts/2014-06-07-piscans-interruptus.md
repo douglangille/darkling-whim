@@ -11,6 +11,8 @@ tags:
   - solitude
   - tension
 feature: /assets/images/piscans-interruptus/Fishing-spinning-reel.jpg
+image_type: "unknown"
+image_status: "unresolved"
 ---
 # Piscans Interruptus
 

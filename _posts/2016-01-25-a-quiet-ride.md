@@ -12,6 +12,9 @@ tags:
   - solitude
   - tension
 feature: /assets/images/a-quiet-ride/14831550395_83c957fbd8_tire-gravel.jpg
+image_type: "photo"
+image_status: "unresolved"
+image_source: "Flickr"
 ---
 # A Quiet Ride
 

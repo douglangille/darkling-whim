@@ -10,6 +10,8 @@ tags:
   - solitude
   - melancholy
 feature: /assets/images/eventually/feature.png
+image_type: "ai"
+image_status: "inferred"
 ---
 # Eventually
 

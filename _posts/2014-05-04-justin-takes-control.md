@@ -11,6 +11,14 @@ tags:
   - intimacy
   - wit
 feature: /assets/images/justin-takes-control/redlight_district_by_neuro_riviera-d2zmr1z.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "Redlight District"
+image_creator: "neuro-riviera"
+image_creator_url: "https://www.deviantart.com/neuro-riviera"
+image_source: "DeviantArt"
+image_source_url: "https://www.deviantart.com/neuro-riviera/art/x-180780407"
+image_license: "All rights reserved"
 ---
 # Justin Takes Control
 

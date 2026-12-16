@@ -11,6 +11,11 @@ tags:
   - solitude
   - wit
 feature: /assets/images/barbecue-no-more/14407329792_5240b7ed7a_b.jpg
+image_type: "photo"
+image_status: "unresolved"
+image_creator: "Darren Flinders"
+image_source: "Flickr"
+image_source_url: "http://www.flickr.com/photos/21308854@N04/14407329792"
 ---
 # Barbecue No More
 
@@ -43,5 +48,3 @@ I followed the wheeled throng on foot-Cows can't pedal very fast-to Town Hall. A
 The Mayor stood up on the steps, slightly above the assembled. Not that he needed to-his stature and regal mane granted him natural charisma. The stately Lion enjoyed his second term in office and would likely win a third. His well-orchestrated Animal Rights platform and Referendum would certainly garner the Emperor's attention. There were few doubts of the overgrown housecat's political ambitions.
 
 I sat on the fountain and put my head in my hands. I never really liked fish.
-
-<small>Photo by <a href="http://www.flickr.com/photos/21308854@N04/14407329792">Darren Flinders</a></small>

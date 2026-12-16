@@ -11,6 +11,8 @@ tags:
   - intimacy
   - tension
 feature: /assets/images/blind-dining/7a730fbeb1bc984eebbc569b0fae90ed.jpg
+image_type: "unknown"
+image_status: "unresolved"
 ---
 # Blind Dining
 

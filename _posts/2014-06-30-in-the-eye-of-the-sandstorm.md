@@ -11,6 +11,11 @@ tags:
   - kith-kin
   - melancholy
 feature: /assets/images/in-the-eye-of-the-sandstorm/Desert_Storm_by_Araken_Starway.jpg
+image_type: "photo"
+image_status: "inferred"
+image_creator: "Araken_Starway"
+image_creator_url: "https://www.deviantart.com/araken-starway"
+image_source: "DeviantArt"
 ---
 # In the Eye of the Sandstorm
 

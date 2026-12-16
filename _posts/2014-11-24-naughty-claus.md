@@ -13,6 +13,11 @@ tags:
   - wit
   - poetry
 feature: /assets/images/naughty-claus/e835b90729fc023ecd0b470de7444e90fe76e6d01db1124293f7c4_640_online-shopping.jpg
+image_type: "photo"
+image_status: "inferred"
+image_source: "Pixabay"
+image_license: "CC0 (Pixabay terms before 2019)"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Naughty Claus
 

@@ -10,6 +10,8 @@ header:
   teaser: /assets/images/free-fall-forward/feature.jpg
   overlay_image: /assets/images/free-fall-forward/feature.jpg
 feature: /assets/images/free-fall-forward/feature.jpg
+image_type: "ai"
+image_status: "verified"
 ---
 # Free-Fall Forward
 

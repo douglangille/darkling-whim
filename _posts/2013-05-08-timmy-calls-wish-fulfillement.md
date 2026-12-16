@@ -11,6 +11,11 @@ tags:
   - kith-kin
   - eerie
 feature: /assets/images/timmy-calls-wish-fulfillement/7091212300ecb41f_1280_telephone.jpg
+image_type: "photo"
+image_status: "inferred"
+image_source: "Pixabay"
+image_license: "CC0 (Pixabay terms before 2019)"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Timmy Calls Wish Fulfillement
 

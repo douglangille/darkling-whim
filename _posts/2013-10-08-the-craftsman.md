@@ -11,6 +11,8 @@ tags:
   - solitude
   - tension
 feature: /assets/images/the-craftsman/Collecting-Knives.jpg
+image_type: "unknown"
+image_status: "unresolved"
 ---
 # The Craftsman
 

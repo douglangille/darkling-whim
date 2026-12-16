@@ -11,6 +11,8 @@ tags:
   - solitude
   - eerie
 feature: /assets/images/calum-in-the-forest/feature.png
+image_type: "ai"
+image_status: "inferred"
 ---
 # Calum in the Forest
 

@@ -11,6 +11,15 @@ tags:
   - intimacy
   - eerie
 feature: /assets/images/the-last-voyage-of-the-nancy/3057385436_c407aa8e3e_b.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "Ship Garthsnaid, ca 1920s"
+image_creator: "National Library NZ on The Commons"
+image_creator_url: "https://www.flickr.com/photos/nationallibrarynz_commons/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/nationallibrarynz_commons/3057385436/"
+image_license: "No known copyright restrictions"
+image_license_url: "https://www.flickr.com/commons/usage/"
 ---
 # The Last Voyage of the Nancy
 
@@ -29,5 +38,3 @@ I feigned a demure composure as I loosened my shawl. "Tis expected, Sir Captain.
 Captain Reynold's intoxicating blood soothed my throat, as his lifeforce flushed my face and tickled my fingertips.
 
 The crew of the Nancy began its voyage with fifty-four souls--- plenty to sustain me to the Americas.
-
-<small>Photo by <a href="http://www.flickr.com/photos/32741315@N06/3057385436">National Library NZ on The Commons</a></small>

@@ -11,6 +11,15 @@ tags:
   - kith-kin
   - melancholy
 feature: /assets/images/agutas-trek/2303495178_2be7a54eda_arctic-tundra.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "Our own Arctic Tundra 1"
+image_creator: "mia3mom"
+image_creator_url: "https://www.flickr.com/photos/mia3mom/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/mia3mom/2303495178/"
+image_license: "CC BY-ND 2.0"
+image_license_url: "https://creativecommons.org/licenses/by-nd/2.0/"
 ---
 # Aguta&#39;s Trek
 
@@ -37,5 +46,3 @@ The great bear shifted and it was Nanook the Man who greeted the young sledmaste
 "Nanuk will guide you."
 
 "You always do, my friend."
-
-<small>Photo by <a href="http://www.flickr.com/photos/81316471@N00/2303495178">mia3mom</a></small>

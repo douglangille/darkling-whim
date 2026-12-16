@@ -11,6 +11,15 @@ tags:
   - intimacy
   - melancholy
 feature: /assets/images/patching-annie/6164022668_e6a611ccfe_b.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "Needle and Thread - September 19th, 2011 (262/365)"
+image_creator: "SkyFireXII"
+image_creator_url: "https://www.flickr.com/photos/skyfire/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/skyfire/6164022668/"
+image_license: "CC BY 2.0"
+image_license_url: "https://creativecommons.org/licenses/by/2.0/"
 ---
 # Patching Annie
 
@@ -59,5 +68,3 @@ Pouring my heart into that doll, I talk to Annie. I tell her the story of my lit
 The clock starts ticking again. I open my eyes and the chair is empty. I hear a girl's giggle from upstairs.
 
 Rising, I smile and whisper, "Thank you, Annie."
-
-<small>Photo by <a href="http://www.flickr.com/photos/26660729@N03/6164022668">SkyFireXII</a></small>

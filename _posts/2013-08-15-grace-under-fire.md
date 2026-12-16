@@ -11,6 +11,11 @@ tags:
   - solitude
   - tension
 feature: /assets/images/grace-under-fire/e835b3062bf0013ecd0b470de7444e90fe76e6d01bb711429cf2c1_640_lab.jpg
+image_type: "photo"
+image_status: "inferred"
+image_source: "Pixabay"
+image_license: "CC0 (Pixabay terms before 2019)"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Grace Under Fire
 

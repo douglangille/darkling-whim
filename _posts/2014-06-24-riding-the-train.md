@@ -11,6 +11,11 @@ tags:
   - intimacy
   - tension
 feature: /assets/images/riding-the-train/subway_car_by_paupah.jpg
+image_type: "photo"
+image_status: "inferred"
+image_creator: "paupah"
+image_creator_url: "https://www.deviantart.com/paupah"
+image_source: "DeviantArt"
 ---
 # Riding the Train
 

@@ -11,6 +11,8 @@ tags:
   - solitude
   - tension
 feature: /assets/images/sierra-enigma/PartialHeterochromia.jpg
+image_type: "unknown"
+image_status: "unresolved"
 ---
 # Sierra Enigma
 

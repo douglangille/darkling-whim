@@ -10,6 +10,9 @@ tags:
   - solitude
   - eerie
 feature: /assets/images/station-seven/feature.png
+image_type: "ai"
+image_status: "verified"
+image_source: "Google"
 ---
 # Station Seven
 

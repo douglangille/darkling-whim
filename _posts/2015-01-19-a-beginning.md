@@ -11,9 +11,16 @@ tags:
   - solitude
   - eerie
 feature: /assets/images/a-beginning/4023271489_298888916d_blood-drop.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "blood drops"
+image_creator: "Jo Naylor"
+image_creator_url: "https://www.flickr.com/photos/pandora_6666/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/pandora_6666/4023271489/"
+image_license: "CC BY 2.0"
+image_license_url: "https://creativecommons.org/licenses/by/2.0/"
 ---
 # A Beginning…
 
 Amy wiped the blood from the corner of her mouth and flushed the toilet quickly before her mother asked questions.
-
-<small>Photo by <a href="http://www.flickr.com/photos/11598937@N08/4023271489">Jo Naylor</a></small>

@@ -12,6 +12,15 @@ tags:
   - melancholy
   - poetry
 feature: /assets/images/confession/8683286803_197ea2417f_sea-siren.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "mermaid"
+image_creator: "CloverJanuary"
+image_creator_url: "https://www.flickr.com/photos/66184165@N08/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/66184165@N08/8683286803/"
+image_license: "CC BY 2.0"
+image_license_url: "https://creativecommons.org/licenses/by/2.0/"
 ---
 # Confession
 
@@ -77,5 +86,3 @@ Murderer! Murderer! I would have ne'er heard that word.
  I ask only the bliss of my fair angel's kiss and the kindness of a dove.  
  To you, in duress, I have confessed the particulars of my deed.  
  I have not lied or e'en tried, yet now.... my soul will ne'er be freed.
-
-<small>Photo by <a href="http://www.flickr.com/photos/66184165@N08/8683286803">Luciaà²¤à²Žà²¤</a></small>

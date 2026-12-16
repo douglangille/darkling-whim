@@ -10,6 +10,9 @@ tags:
   - kith-kin
   - tension
 feature: /assets/images/black-malibu/feature.png
+image_type: "ai"
+image_status: "verified"
+image_source: "OpenAI"
 ---
 # Black Malibu
 

@@ -11,6 +11,9 @@ tags:
   - melancholy
 feature: /assets/images/filed-under/feature.png
 feature_y: 50.0%
+image_type: "ai"
+image_status: "verified"
+image_source: "Google"
 ---
 # Filed Under
 

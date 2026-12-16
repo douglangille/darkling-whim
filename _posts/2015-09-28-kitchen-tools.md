@@ -12,6 +12,11 @@ tags:
   - wit
   - haley
 feature: /assets/images/kitchen-tools/9464995143_626fb980cd_b.jpg
+image_type: "photo"
+image_status: "unresolved"
+image_creator: "poppet with a camera"
+image_source: "Flickr"
+image_source_url: "http://www.flickr.com/photos/30070299@N06/9464995143"
 ---
 # Kitchen Tools
 
@@ -26,5 +31,3 @@ I grabbed the long cook's knife and swung it overhead and, in one swift motion, 
 "Haley..." she said, wide eyed. "You're deadly with that thing."
 
 I smirked. "I told you only the steel one would work."
-
-<small>Photo by <a href="http://www.flickr.com/photos/30070299@N06/9464995143">poppet with a camera</a></small>

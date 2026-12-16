@@ -12,6 +12,15 @@ tags:
   - tension
   - haley
 feature: /assets/images/haley-on-a-plane/10632832054_b9b2130677_b.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "LOCKHEED C-130 HERCULES"
+image_creator: "airlines470"
+image_creator_url: "https://www.flickr.com/photos/airlines470/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/airlines470/10632832054/"
+image_license: "CC BY-SA 2.0"
+image_license_url: "https://creativecommons.org/licenses/by-sa/2.0/"
 ---
 # Haley on a Plane
 
@@ -52,5 +61,3 @@ I heard a load roar and explosion as the wet splash of brain and blood landed on
 "Whoops."
 
 "Whoops?" I sat back on the floor and laughed until my stomach hurt. Jimmy joined me. It was nice.
-
-<small>Photo by <a href="http://www.flickr.com/photos/16103393@N05/10632832054">airlines470</a></small>

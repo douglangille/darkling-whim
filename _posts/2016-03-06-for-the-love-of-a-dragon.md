@@ -12,6 +12,12 @@ tags:
   - intimacy
   - melancholy
 feature: /assets/images/for-the-love-of-a-dragon/dragon-1014565_1280.jpg
+image_type: "photo"
+image_status: "inferred"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/id-1014565/"
+image_license: "CC0 (Pixabay terms before 2019)"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # For the Love of a Dragon
 

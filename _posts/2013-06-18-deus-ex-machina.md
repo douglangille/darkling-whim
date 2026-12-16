@@ -11,6 +11,11 @@ tags:
   - kith-kin
   - wit
 feature: /assets/images/deus-ex-machina/1b5b1dfcb4aa9054_1280_detective1.jpg
+image_type: "photo"
+image_status: "inferred"
+image_source: "Pixabay"
+image_license: "CC0 (Pixabay terms before 2019)"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Deus Ex Machina
 

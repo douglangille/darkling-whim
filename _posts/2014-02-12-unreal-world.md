@@ -11,6 +11,11 @@ tags:
   - intimacy
   - melancholy
 feature: /assets/images/unreal-world/holding_hands_by_xperianceART.jpg
+image_type: "photo"
+image_status: "inferred"
+image_creator: "xperianceART"
+image_creator_url: "https://www.deviantart.com/xperianceart"
+image_source: "DeviantArt"
 ---
 # Unreal World
 

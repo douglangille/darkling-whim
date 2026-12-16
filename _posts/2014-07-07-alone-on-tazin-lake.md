@@ -11,6 +11,8 @@ tags:
   - kith-kin
   - melancholy
 feature: /assets/images/alone-on-tazin-lake/IMG-20121020-00007.jpg
+image_type: "unknown"
+image_status: "unresolved"
 ---
 # Alone on Tazin Lake
 

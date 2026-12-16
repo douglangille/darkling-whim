@@ -11,6 +11,8 @@ tags:
   - tension
 feature: /assets/images/dannys-redemption/6f9ed9b8c740fbab381ffde33d22b056.jpg
 feature_y: 50.0%
+image_type: "unknown"
+image_status: "unresolved"
 ---
 # Danny's Redemption
 

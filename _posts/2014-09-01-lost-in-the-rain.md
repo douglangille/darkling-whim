@@ -12,6 +12,8 @@ tags:
   - eerie
   - poetry
 feature: /assets/images/lost-in-the-rain/Storm_Drain.jpg
+image_type: "unknown"
+image_status: "unresolved"
 ---
 # Lost in the Rain
 

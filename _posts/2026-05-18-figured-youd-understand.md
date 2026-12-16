@@ -10,6 +10,9 @@ tags:
   - kith-kin
   - eerie
 feature: /assets/images/figured-youd-understand/figured-youd-understand.png
+image_type: "ai"
+image_status: "verified"
+image_source: "OpenAI"
 ---
 # Figured You'd Understand
 

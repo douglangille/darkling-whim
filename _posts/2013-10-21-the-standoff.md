@@ -11,6 +11,15 @@ tags:
   - solitude
   - wit
 feature: /assets/images/the-standoff/5923105171_90007ff833_cat-mouse.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "Tomtom and lunch"
+image_creator: "Airwolfhound"
+image_creator_url: "https://www.flickr.com/photos/24874528@N04/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/24874528@N04/5923105171/"
+image_license: "CC BY-SA 2.0"
+image_license_url: "https://creativecommons.org/licenses/by-sa/2.0/"
 ---
 # The Standoff
 
@@ -23,5 +32,3 @@ Costumed munchkins thundered up the walk, breaking the standoff. Missy sat and c
 The children left, satisfied with their haul. Smack! A candy apple fell unnoticed save the two combatants.
 
 Show time!
-
-<small>Photo by <a href="http://www.flickr.com/photos/24874528@N04/5923105171">Airwolfhound</a></small>

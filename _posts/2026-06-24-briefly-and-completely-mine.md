@@ -10,6 +10,9 @@ tags:
   - speculative
   - intimacy
   - melancholy
+image_type: "ai"
+image_status: "verified"
+image_source: "Google"
 ---
 # Briefly and Completely Mine
 

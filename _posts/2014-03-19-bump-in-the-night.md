@@ -12,6 +12,15 @@ tags:
   - eerie
   - poetry
 feature: /assets/images/bump-in-the-night/4125927607_0aa78d3a4f_b.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "Don't Close Your Eyes"
+image_creator: "gfpeck"
+image_creator_url: "https://www.flickr.com/photos/wespeck/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/wespeck/4125927607/"
+image_license: "CC BY-ND 2.0"
+image_license_url: "https://creativecommons.org/licenses/by-nd/2.0/"
 ---
 # Bump in the Night
 
@@ -25,5 +34,3 @@ Matted-hair and rotted teeth,
  what's that creaking on the floor?  
  Banging, scraping in the dark of night,  
  keeps the children awake in fright.
-
-<small>Photo by <a href="http://www.flickr.com/photos/44442915@N00/4125927607">gfpeck</a></small>

@@ -12,6 +12,11 @@ tags:
   - melancholy
   - poetry
 feature: /assets/images/late-at-night/Hospital_by_sheisviolence.jpg
+image_type: "photo"
+image_status: "inferred"
+image_creator: "sheisviolence"
+image_creator_url: "https://www.deviantart.com/sheisviolence"
+image_source: "DeviantArt"
 ---
 # Late at Night
 

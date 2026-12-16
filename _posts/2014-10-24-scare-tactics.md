@@ -11,6 +11,15 @@ tags:
   - intimacy
   - wit
 feature: /assets/images/scare-tactics/8117718787_218466fc67_ghost-sheet.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "green sheet spook"
+image_creator: "creepyhalloweenimages"
+image_creator_url: "https://www.flickr.com/photos/halloweenstock/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/halloweenstock/8117718787/"
+image_license: "CC BY 2.0"
+image_license_url: "https://creativecommons.org/licenses/by/2.0/"
 ---
 # Scare Tactics
 
@@ -33,5 +42,3 @@ feature: /assets/images/scare-tactics/8117718787_218466fc67_ghost-sheet.jpg
 "A dirty dog with tentacles, spider-lady."
 
 "Shhh... here they come. We'll pick this up later."
-
-<small>Photo by <a href="http://www.flickr.com/photos/51580381@N04/8117718787">creepyhalloweenimages</a></small>

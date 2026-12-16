@@ -11,6 +11,15 @@ tags:
   - intimacy
   - wit
 feature: /assets/images/moby-on-the-beach/1196478322_fec1df88ce_b.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "cover"
+image_creator: "lincoln-log"
+image_creator_url: "https://www.flickr.com/photos/lincolnlog/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/lincolnlog/1196478322/"
+image_license: "CC BY 2.0"
+image_license_url: "https://creativecommons.org/licenses/by/2.0/"
 ---
 # Moby on the Beach
 
@@ -23,5 +32,3 @@ As the object came closer, it looked like a fishing boat with some strange appar
 He came up to me and offered a large hand.
 
 "Call me Ishmael," he said.
-
-<small>Photo by <a href="http://www.flickr.com/photos/65553294@N00/1196478322">lincoln-log</a></small>

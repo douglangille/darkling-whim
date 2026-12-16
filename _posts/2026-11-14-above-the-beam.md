@@ -9,6 +9,9 @@ tags:
   - grounded
   - kith-kin
   - melancholy
+image_type: "ai"
+image_status: "verified"
+image_source: "OpenAI"
 ---
 
 # Above the Beam

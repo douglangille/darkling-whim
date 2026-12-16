@@ -11,6 +11,9 @@ tags:
   - melancholy
   - haley
 feature: /assets/images/doesnt-matter/feature.png
+image_type: "ai"
+image_status: "verified"
+image_source: "OpenAI"
 ---
 # Doesn't Matter
 

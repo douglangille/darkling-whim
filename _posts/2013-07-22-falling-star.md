@@ -11,6 +11,15 @@ tags:
   - intimacy
   - melancholy
 feature: /assets/images/falling-star/4949129334_4de1a73374_b_falling-star.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "Save it for a rainy day."
+image_creator: "Neal."
+image_creator_url: "https://www.flickr.com/photos/31878512@N06/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/31878512@N06/4949129334/"
+image_license: "CC BY 2.0"
+image_license_url: "https://creativecommons.org/licenses/by/2.0/"
 ---
 # Falling Star
 
@@ -55,5 +64,3 @@ They looked at each other. Excitement and curiosity danced in their eyes. "Let's
 Jonathan reached forward. His hands and upper arms disappeared as they sank inside. He withdrew them back slowly carrying something. Martha stared in utter astonishment as her husband and lover delivered a small wriggling child from the pod's womb. With the delicate tenderness of a new father, he handed the baby over to his awestruck beloved. Martha beheld the tiny bundle and felt joy for the first time in a long time.
 
 Sometimes, wishes do come true.
-
-<small>Photo by <a href="http://www.flickr.com/photos/31878512@N06/4949129334">Neal.</a></small>

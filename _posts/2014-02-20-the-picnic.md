@@ -12,6 +12,14 @@ tags:
   - eerie
   - poetry
 feature: /assets/images/the-picnic/Hole_y_Tree_by_flurrynight.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "Hole-y Tree"
+image_creator: "flurrynight"
+image_creator_url: "https://www.deviantart.com/flurrynight"
+image_source: "DeviantArt"
+image_source_url: "https://www.deviantart.com/flurrynight/art/Hole-y-Tree-37603231"
+image_license: "All rights reserved"
 ---
 # The Picnic
 
@@ -44,7 +52,5 @@ As the cubs tugged me, from inside the tree, I madly sported a grin.
 
 *For every bear, that ever there was, will gather there for certain.*  
  *Because today's the day, the Teddy Bears have their picnic.*
-
-<small>Photo by <a href="http://flurrynight.deviantart.com/art/Hole-y-Tree-37603231">flurrynight</a></small>
 
 ***NOTE: This poem also appears in <a href="http://alongstoryshort.net/the-picnic/">Reader's Carnival</a>.***

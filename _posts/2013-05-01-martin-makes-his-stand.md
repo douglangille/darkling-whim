@@ -11,6 +11,15 @@ tags:
   - solitude
   - wit
 feature: /assets/images/martin-makes-his-stand/3840887124_0908c40ecf_blueberry-rake.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "Organic blueberries - no spraying"
+image_creator: "varresa"
+image_creator_url: "https://www.flickr.com/photos/varresa/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/varresa/3840887124/"
+image_license: "CC BY-SA 2.0"
+image_license_url: "https://creativecommons.org/licenses/by-sa/2.0/"
 ---
 # Martin Makes His Stand
 
@@ -37,5 +46,3 @@ He worked swiftly and deliberately with his free hand so as to not upset the con
 When it was finished, Martin calmly removed the rake and went inside. He collected his little instruments of retribution and returned them to the tub. He turned on the fan, closed the door to the shack and retreated to the safety of his truck.
 
 No one saw him drive off into the setting sun.
-
-<small>Photo by <a href="http://www.flickr.com/photos/61494616@N00/3840887124">varresa</a></small>

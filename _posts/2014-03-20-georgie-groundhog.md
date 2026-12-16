@@ -11,6 +11,11 @@ tags:
   - solitude
   - wit
 feature: /assets/images/georgie-groundhog/7420708952_0c90eb0fea_b.jpg
+image_type: "photo"
+image_status: "unresolved"
+image_creator: "Glyn Lowe Photoworks."
+image_source: "Flickr"
+image_source_url: "http://www.flickr.com/photos/65354164@N02/7420708952"
 ---
 # Georgie Groundhog
 
@@ -35,5 +40,3 @@ What greet him wasn't the winter storm his almanac predicted, but a gorgeous spr
 Georgie's whiskers twitched in embarrassed. He'd been having a dream.
 
 Spring came after all.
-
-<small>Photo by <a href="http://www.flickr.com/photos/65354164@N02/7420708952">Glyn Lowe Photoworks.</a></small>

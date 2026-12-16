@@ -11,6 +11,15 @@ tags:
   - solitude
   - wit
 feature: /assets/images/intention/3445269852_bca2f85d3c_b-1.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "Lego robber in jail."
+image_creator: "ABN2"
+image_creator_url: "https://www.flickr.com/photos/abn2/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/abn2/3445269852/"
+image_license: "CC BY 2.0"
+image_license_url: "https://creativecommons.org/licenses/by/2.0/"
 ---
 # Intention
 
@@ -51,5 +60,3 @@ The entire contents of seven city blocks worth of refuse poured atop Larry's car
 Larry had been so careful to make sure that his boss's body was dismembered and dropped in nine different dumpsters. It clearly wasn't in the Master Plan to be still in the city on Collection Day. Larry didn't believe in Luck or Fate. Either he was in charge or someone else was. Deleting all the old email from his tormentor seemed like a good idea at the time.
 
 The Road to Hell is paved with Good Intentions.
-
-<small>Photo by <a href="http://www.flickr.com/photos/35802168@N08/3445269852">ABN2</a></small>

@@ -11,6 +11,11 @@ tags:
   - kith-kin
   - melancholy
 feature: /assets/images/mitzy-and-the-butterfly/8b973b71609dfded_640.jpg
+image_type: "photo"
+image_status: "inferred"
+image_source: "Pixabay"
+image_license: "CC0 (Pixabay terms before 2019)"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Mitzy and the Butterfly
 

@@ -12,6 +12,15 @@ tags:
   - tension
   - revised
 feature: /assets/images/let-the-chips-fall/3648773666_35714d3792_b.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "DSCN5421"
+image_creator: "Sweet One"
+image_creator_url: "https://www.flickr.com/photos/sweetone/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/sweetone/3648773666/"
+image_license: "CC BY-SA 2.0"
+image_license_url: "https://creativecommons.org/licenses/by-sa/2.0/"
 ---
 # Let the Chips Fall
 

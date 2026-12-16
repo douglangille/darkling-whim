@@ -11,6 +11,15 @@ tags:
   - solitude
   - eerie
 feature: /assets/images/emerald-fire/4877453831_9016c0ac98_b.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "Cart"
+image_creator: "Яick Harris"
+image_creator_url: "https://www.flickr.com/photos/rickharris/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/rickharris/4877453831/"
+image_license: "CC BY-SA 2.0"
+image_license_url: "https://creativecommons.org/licenses/by-sa/2.0/"
 ---
 # Emerald Fire
 
@@ -23,5 +32,3 @@ When my stomach settled, I tried to stand up straight and found I couldn't witho
 I brought my hands in front of me and saw the withered things that had held me a few moments ago. Panic rose in me as I felt my face, tracing the lines and coarseness of a life lived on the rough.
 
 Rummaging through what apparently was now my cart, I found a broken mirror. I looked at my reflection and confirmed my dread. The emerald fire was gone and a young man's azure blue shone back from ancient eyes.
-
-<small>Photo by <a href="http://www.flickr.com/photos/37153080@N00/4877453831">Ð¯ick Harris</a></small>

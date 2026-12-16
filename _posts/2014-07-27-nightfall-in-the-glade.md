@@ -11,6 +11,8 @@ tags:
   - kith-kin
   - tension
 feature: /assets/images/nightfall-in-the-glade/Forest_Glade.jpg
+image_type: "unknown"
+image_status: "unresolved"
 ---
 # Nightfall in the Glade
 

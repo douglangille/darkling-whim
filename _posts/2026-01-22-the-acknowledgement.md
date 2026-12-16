@@ -10,6 +10,8 @@ tags:
   - intimacy
   - melancholy
 feature: /assets/images/the-acknowledgement/feature.png
+image_type: "ai"
+image_status: "inferred"
 ---
 # The Acknowledgement
 

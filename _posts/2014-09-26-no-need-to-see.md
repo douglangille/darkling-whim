@@ -12,11 +12,18 @@ tags:
   - wit
   - poetry
 feature: /assets/images/no-need-to-see/5416221717_35b9fcf7be_b.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "Red Candles"
+image_creator: "Alexandre Dulaunoy"
+image_creator_url: "https://www.flickr.com/photos/adulau/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/adulau/5416221717/"
+image_license: "CC BY-SA 2.0"
+image_license_url: "https://creativecommons.org/licenses/by-sa/2.0/"
 ---
 # No Need to See
 
 warm oil on your back  
  my hands exploring your curves  
  teasing fingertips
-
-<small>Photo by <a href="http://www.flickr.com/photos/31797858@N00/5416221717">Alexandre Dulaunoy</a></small>

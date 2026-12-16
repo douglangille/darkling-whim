@@ -12,6 +12,15 @@ tags:
   - melancholy
   - poetry
 feature: /assets/images/flying-home/14870589051_81e9103ce2_b.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "Venus & Crescent Moon from Plane"
+image_creator: "Nohrmal"
+image_creator_url: "https://www.flickr.com/photos/nohrmal/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/nohrmal/14870589051/"
+image_license: "CC BY-ND 2.0"
+image_license_url: "https://creativecommons.org/licenses/by-nd/2.0/"
 ---
 # Flying Home
 
@@ -39,5 +48,3 @@ The trail has ended, safe and sound,
  There's nothing like feeling solid ground.  
  But one thing's better, if I may be so bold,  
  A smiling beauty, to embrace and hold.
-
-<small>Photo by <a href="http://www.flickr.com/photos/91188591@N06/14870589051">Nohrmal</a></small>

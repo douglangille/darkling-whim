@@ -12,6 +12,8 @@ header:
   teaser: /assets/images/eddie-zero/eddie-zero.png
   overlay_image: /assets/images/eddie-zero/eddie-zero.png
 feature: /assets/images/eddie-zero/eddie-zero.png
+image_type: "ai"
+image_status: "inferred"
 ---
 # Eddie Zero
 

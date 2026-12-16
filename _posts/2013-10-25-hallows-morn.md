@@ -11,6 +11,15 @@ tags:
   - kith-kin
   - wit
 feature: /assets/images/hallows-morn/15763329850_bb142a25a4_b.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "Observing a mouse while lurking in the shadow"
+image_creator: "John Pemble"
+image_creator_url: "https://www.flickr.com/photos/ambientjohn/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/ambientjohn/15763329850/"
+image_license: "CC BY-ND 2.0"
+image_license_url: "https://creativecommons.org/licenses/by-nd/2.0/"
 ---
 # Hallow's Morn
 
@@ -59,5 +68,3 @@ Two armloads of hardwood later, the wood range glowed orange and the cauldron bo
 There was a scratching at the door, then a familiar, welcome sound.
 
 "Meow."
-
-<small>Photo by <a href="http://www.flickr.com/photos/9127362@N05/15763329850">John Pemble</a></small>

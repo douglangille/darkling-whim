@@ -11,6 +11,15 @@ tags:
   - solitude
   - wit
 feature: /assets/images/newsworthy/3810416462_ac86d2645b_newsroom.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "Newseum Interactive Newsroom Camera"
+image_creator: "Mr.TinMD"
+image_creator_url: "https://www.flickr.com/photos/mr_t_in_dc/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/mr_t_in_dc/3810416462/"
+image_license: "CC BY-ND 2.0"
+image_license_url: "https://creativecommons.org/licenses/by-nd/2.0/"
 ---
 # Newsworthy
 
@@ -81,5 +90,3 @@ Cameraman Joe dimmed the lights and turned on the pots. "In four... three..." Th
 Show time. Queue music, camera-one on the desk. *Doesn't Wendy look pretty? Isn't David so dapper-looking? Don't they make a lovely pair? *Fade out music, camera-two on David.
 
 "Tonight's top story. An exclusive anonymous tip to this station and the local authorities hits close to home. Michael Valentino has just been arrested for extortion, racketeering and several organized crime-related offenses. He has been detained and will be arraigned in the morning. Mister Valentino is also being questioned for the suspected murder of our own Janice Henderson."
-
-<small>Photo by <a href="http://www.flickr.com/photos/7471115@N08/3810416462">Mr.TinDC</a></small>

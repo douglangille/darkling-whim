@@ -12,6 +12,15 @@ tags:
   - wit
   - poetry
 feature: /assets/images/strange-love/2535792133_23d929a8a7_b.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: " Circus"
+image_creator: "'Playingwithbrushes'"
+image_creator_url: "https://www.flickr.com/photos/playingwithpsp/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/playingwithpsp/2535792133/"
+image_license: "CC BY 2.0"
+image_license_url: "https://creativecommons.org/licenses/by/2.0/"
 ---
 # Strange Love
 
@@ -20,5 +29,3 @@ There once was a lady, hailing from the circus
  But there was something about her  
  I was smitten, her lover  
  I'd braid it but her girth made me nervous
-
-<small>Photo by <a href="http://www.flickr.com/photos/82518118@N00/2535792133">'Playingwithbrushes'</a></small>

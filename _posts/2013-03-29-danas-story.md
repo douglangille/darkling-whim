@@ -11,6 +11,15 @@ tags:
   - kith-kin
   - tension
 feature: /assets/images/danas-story/63224608_b2dd0efea4_b_campfire.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "Campfire Blackhole"
+image_creator: "Aaron Wagner"
+image_creator_url: "https://www.flickr.com/photos/copilot/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/copilot/63224608/"
+image_license: "CC BY-SA 2.0"
+image_license_url: "https://creativecommons.org/licenses/by-sa/2.0/"
 ---
 # Dana's Story
 
@@ -143,5 +152,3 @@ Two vehicles approach. Another cruiser. Another more familiar. The Jeep stops fi
 His sidekicks are mere children. I see the tremble of their trigger-fingers and smell the sweat on their brows. Two shots and he didn't flinch. Control expected this. Who is the bigger monster? We face each other alone. Both fingers twitch and deliver our response to Control. *Fuck you. We are our own master.*
 
 I hear Prim scream my name. "Dana!" I glimpse the faint smoke from the pistol barrel behind her as I feel the hot slug tear through my upper abdomen. Kill shot. The monster is slain. We are at peace.
-
-<small>Photo by <a href="http://www.flickr.com/photos/42801767@N00/63224608">Aaron Wagner</a></small>

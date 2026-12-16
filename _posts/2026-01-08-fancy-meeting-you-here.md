@@ -11,6 +11,8 @@ tags:
   - intimacy
   - tension
 feature: /assets/images/fancy-meeting-you-here/feature.png
+image_type: "ai"
+image_status: "inferred"
 ---
 # Fancy Meeting You Here
 

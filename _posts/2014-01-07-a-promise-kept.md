@@ -11,6 +11,15 @@ tags:
   - kith-kin
   - melancholy
 feature: /assets/images/a-promise-kept/4297653599_5d435cf261_b_peggy-cove.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "DGJ_4579 - Peggy's Point Lighthouse"
+image_creator: "archer10 (Dennis)"
+image_creator_url: "https://www.flickr.com/photos/archer10/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/archer10/4297653599/"
+image_license: "CC BY-SA 2.0"
+image_license_url: "https://creativecommons.org/licenses/by-sa/2.0/"
 ---
 # A Promise Kept
 
@@ -63,5 +72,3 @@ I held the box while Marnie opened it up and untied the bag inside. A wisp of wi
 I turned back to the sea and felt the scant warmth of the sun.
 
 "Goodbye, Andy."
-
-<small>Photo by <a href="http://www.flickr.com/photos/22490717@N02/4297653599">archer10 (Dennis) (52M Views)</a></small>

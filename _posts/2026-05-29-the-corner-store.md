@@ -11,6 +11,9 @@ tags:
   - eerie
 feature: /assets/images/the-corner-store/the-corner-store.png
 feature_y: 50.0%
+image_type: "ai"
+image_status: "verified"
+image_source: "Google"
 ---
 # The Corner Store
 

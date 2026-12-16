@@ -11,6 +11,8 @@ tags:
   - intimacy
   - melancholy
 feature: /assets/images/a-love-darkly/a-love-darkly.png
+image_type: "ai"
+image_status: "inferred"
 ---
 # A Love, Darkly
 

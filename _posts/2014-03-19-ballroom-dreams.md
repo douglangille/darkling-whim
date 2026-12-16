@@ -11,6 +11,11 @@ tags:
   - intimacy
   - melancholy
 feature: /assets/images/ballroom-dreams/ea34b1072df31c3e81584d04ee44408be273e7d61ab6164594f9_640_masquerade.png
+image_type: "photo"
+image_status: "inferred"
+image_source: "Pixabay"
+image_license: "CC0 (Pixabay terms before 2019)"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Ballroom Dreams
 

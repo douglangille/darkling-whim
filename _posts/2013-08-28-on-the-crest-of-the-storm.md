@@ -12,6 +12,11 @@ tags:
   - tension
   - poetry
 feature: /assets/images/on-the-crest-of-the-storm/a1bc99068ab8b46b_1280_lightning.jpg
+image_type: "photo"
+image_status: "inferred"
+image_source: "Pixabay"
+image_license: "CC0 (Pixabay terms before 2019)"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # On the Crest of the Storm
 

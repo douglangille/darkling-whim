@@ -12,6 +12,14 @@ tags:
   - revised
 revised: 2026-04-03
 feature: /assets/images/helter-swelter/twenty_two_degrees___the_icy_swelter_by_dacyanwaffle123-d52czmu.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "Twenty-Two Degrees - The Icy Swelter"
+image_creator: "DaCyanWaffle123"
+image_creator_url: "https://www.deviantart.com/dacyanwaffle123"
+image_source: "DeviantArt"
+image_source_url: "https://www.deviantart.com/dacyanwaffle123/art/x-306296166"
+image_license: "All rights reserved"
 ---
 # Helter Swelter
 

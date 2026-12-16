@@ -11,6 +11,15 @@ tags:
   - kith-kin
   - wit
 feature: /assets/images/down-the-hill/24719250735_3cfb5af0f8_toboggan.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "Toboggan Ride"
+image_creator: "Me in ME"
+image_creator_url: "https://www.flickr.com/photos/pavdw/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/pavdw/24719250735/"
+image_license: "CC BY 2.0"
+image_license_url: "https://creativecommons.org/licenses/by/2.0/"
 ---
 # Down the Hill
 
@@ -29,5 +38,3 @@ feature: /assets/images/down-the-hill/24719250735_3cfb5af0f8_toboggan.jpg
 "Probably not. Wanna double up on Woody? The extra weight will make it faster."
 
 "Awesome!"
-
-<small>Photo by <a href="http://www.flickr.com/photos/12357841@N02/24719250735">Me in ME</a></small>

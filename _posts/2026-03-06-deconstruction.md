@@ -10,6 +10,8 @@ tags:
   - solitude
   - eerie
 feature: /assets/images/deconstruction/feature.jpg
+image_type: "ai"
+image_status: "inferred"
 ---
 # Deconstruction
 

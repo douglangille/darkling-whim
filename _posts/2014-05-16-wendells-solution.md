@@ -11,6 +11,15 @@ tags:
   - kith-kin
   - tension
 feature: /assets/images/wendells-solution/249752730_c02409b9ca_o.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "Guard Tower"
+image_creator: "quiddle."
+image_creator_url: "https://www.flickr.com/photos/quiddle/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/quiddle/249752730/"
+image_license: "CC BY-SA 2.0"
+image_license_url: "https://creativecommons.org/licenses/by-sa/2.0/"
 ---
 # Wendell's Solution
 

@@ -12,6 +12,8 @@ tags:
   - melancholy
   - poetry
 feature: /assets/images/last-glimpse/armagedon-6.jpg
+image_type: "unknown"
+image_status: "unresolved"
 ---
 # Last Glimpse
 

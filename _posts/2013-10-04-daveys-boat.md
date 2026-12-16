@@ -11,6 +11,11 @@ tags:
   - solitude
   - tension
 feature: /assets/images/daveys-boat/7c12253e0cafcd77_640_rain-street.jpg
+image_type: "photo"
+image_status: "inferred"
+image_source: "Pixabay"
+image_license: "CC0 (Pixabay terms before 2019)"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Davey's Boat
 

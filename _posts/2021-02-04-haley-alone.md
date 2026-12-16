@@ -12,6 +12,8 @@ tags:
   - melancholy
   - haley
 feature: /assets/images/haley-alone/img_0014.jpg
+image_type: "unknown"
+image_status: "unresolved"
 ---
 # Haley Alone
 

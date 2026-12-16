@@ -12,6 +12,8 @@ tags:
   - wit
   - revised
 feature: /assets/images/from-the-window/IMG_0342.jpg
+image_type: "unknown"
+image_status: "unresolved"
 ---
 # From the Window
 

@@ -11,6 +11,14 @@ tags:
   - solitude
   - melancholy
 feature: /assets/images/scrambled/Soft_Scrambled_Eggs_by_linde_lazer.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "Soft-Scrambled Eggs"
+image_creator: "l-lazer"
+image_creator_url: "https://www.deviantart.com/l-lazer"
+image_source: "DeviantArt"
+image_source_url: "https://www.deviantart.com/linde-lazer/art/Soft-Scrambled-Eggs-122355505"
+image_license: "All rights reserved"
 ---
 # Scrambled
 
@@ -137,5 +145,3 @@ She delivered the coffee and flitted off. I took a satisfying slug, appreciating
 I looked across the table and she was there.
 
 "Hi, Ginny."
-
-<small>Photo by <a href="http://linde-lazer.deviantart.com/art/Soft-Scrambled-Eggs-122355505">linde-lazer</a></small>

@@ -11,6 +11,11 @@ tags:
   - solitude
   - wit
 feature: /assets/images/thanksgiving/fd92d88a97190e7a_1280_thanksgiving.jpg
+image_type: "photo"
+image_status: "inferred"
+image_source: "Pixabay"
+image_license: "CC0 (Pixabay terms before 2019)"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Thanksgiving
 

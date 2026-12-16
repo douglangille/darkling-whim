@@ -12,6 +12,11 @@ tags:
   - tension
   - haley
 feature: /assets/images/is-this-the-end-haley/c7eae012190627c8_1280_night-birds.jpg
+image_type: "photo"
+image_status: "inferred"
+image_source: "Pixabay"
+image_license: "CC0 (Pixabay terms before 2019)"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # Is This the End, Haley?
 

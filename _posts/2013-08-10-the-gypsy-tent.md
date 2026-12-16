@@ -12,6 +12,12 @@ tags:
   - eerie
   - poetry
 feature: /assets/images/the-gypsy-tent/light_in_a_gypsy_tent_by_fissionvision-d4ew8s9.jpg
+image_type: "photo"
+image_status: "inferred"
+image_creator: "FissionVision"
+image_creator_url: "https://www.deviantart.com/fissionvision"
+image_source: "DeviantArt"
+image_source_url: "http://www.deviantart.com/art/Light-in-a-Gypsy-Tent-266883705"
 ---
 # The Gypsy Tent
 
@@ -114,5 +120,3 @@ The pennant flapped in an angry breeze.
  That marked the end of my life in ease.  
  The gypsy devil says I've had my fill.  
  My time is up. Gotta pay the bill.
-
-<small>Photo by <a href="http://www.deviantart.com/art/Light-in-a-Gypsy-Tent-266883705">FissionVision</a></small>

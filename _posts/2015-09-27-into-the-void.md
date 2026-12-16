@@ -12,6 +12,15 @@ tags:
   - tension
 feature: /assets/images/into-the-void/6336363394_213bd59a9b_b.jpg
 feature_y: 50.0%
+image_type: "photo"
+image_status: "verified"
+image_title: "Silk Road #13"
+image_creator: "Jonathan Kos-Read"
+image_creator_url: "https://www.flickr.com/photos/jonathankosread/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/jonathankosread/6336363394/"
+image_license: "CC BY-ND 2.0"
+image_license_url: "https://creativecommons.org/licenses/by-nd/2.0/"
 ---
 # Into the Void
 
@@ -71,5 +80,3 @@ I rested my hand on Willem's shoulder. "Lower the ship, Mate. And bring everyone
 Maybe we'd make it. Maybe not.
 
 *We have to try.*
-
-<small>Photo by <a href="http://www.flickr.com/photos/47223993@N03/6336363394">Jonathan Kos-Read</a></small>

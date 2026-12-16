@@ -11,6 +11,12 @@ header:
   teaser: /assets/images/artemis-nightrise/flickr-6620255181-original.jpg
   overlay_image: /assets/images/artemis-nightrise/flickr-6620255181-original.jpg
 feature: /assets/images/artemis-nightrise/flickr-6620255181-original.jpg
+image_type: "photo"
+image_status: "inferred"
+image_title: "Comet Lovejoy from the International Space Station"
+image_creator: "Dan Burbank / NASA"
+image_source: "NASA"
+image_license: "Public domain"
 ---
 # Artemis Nightrise
 

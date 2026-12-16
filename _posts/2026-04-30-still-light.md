@@ -9,6 +9,8 @@ header:
   teaser: /assets/images/still-light/feature.png
   overlay_image: /assets/images/still-light/feature.png
 feature: /assets/images/still-light/feature.png
+image_type: "ai"
+image_status: "inferred"
 ---
 # Still Light
 

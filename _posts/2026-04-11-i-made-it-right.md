@@ -9,6 +9,8 @@ header:
   overlay_image: /assets/images/i-made-it-right/IMG_0122.png
 excerpt: The steam wand hisses.
 feature: /assets/images/i-made-it-right/IMG_0122.png
+image_type: "ai"
+image_status: "inferred"
 ---
 # I Made It Right
 

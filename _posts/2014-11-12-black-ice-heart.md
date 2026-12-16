@@ -12,6 +12,15 @@ tags:
   - melancholy
   - poetry
 feature: /assets/images/black-ice-heart/2904993736_e42f8ec487_z.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "Black Heart"
+image_creator: "kreg.steppe"
+image_creator_url: "https://www.flickr.com/photos/spyndle/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/spyndle/2904993736/"
+image_license: "CC BY-SA 2.0"
+image_license_url: "https://creativecommons.org/licenses/by-sa/2.0/"
 ---
 # Black Ice Heart
 

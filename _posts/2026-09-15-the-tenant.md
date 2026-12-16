@@ -10,6 +10,9 @@ tags:
   - intimacy
   - eerie
 feature: /assets/images/the-tenant/feature.png
+image_type: "ai"
+image_status: "verified"
+image_source: "OpenAI"
 ---
 # The Tenant
 

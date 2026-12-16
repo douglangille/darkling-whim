@@ -11,6 +11,12 @@ tags:
   - solitude
   - tension
 feature: /assets/images/the-dark-pool-of-lamia/water-drop-173751.jpg
+image_type: "photo"
+image_status: "inferred"
+image_source: "Pixabay"
+image_source_url: "https://pixabay.com/photos/id-173751/"
+image_license: "CC0 (Pixabay terms before 2019)"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # The Dark Pool of Lamia
 

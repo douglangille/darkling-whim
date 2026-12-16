@@ -10,6 +10,9 @@ tags:
   - intimacy
   - melancholy
 feature: /assets/images/perfect-morning/feature.png
+image_type: "ai"
+image_status: "verified"
+image_source: "OpenAI"
 ---
 # Perfect Morning
 

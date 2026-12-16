@@ -12,6 +12,15 @@ tags:
   - wit
   - poetry
 feature: /assets/images/black-friday/15709773049_55712386fe_b.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "Black Friday"
+image_creator: "Jim Bauer"
+image_creator_url: "https://www.flickr.com/photos/lens-cap/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/lens-cap/15709773049/"
+image_license: "CC BY-ND 2.0"
+image_license_url: "https://creativecommons.org/licenses/by-nd/2.0/"
 ---
 # Black Friday
 
@@ -24,5 +33,3 @@ I knocked over puzzles under the Blue Light,
  The objective was clear, it burned so bright.  
  Now, in jail I sit, considering my plight  
  I'll never tackle a Black Friday night.
-
-<small>Photo by <a href="http://www.flickr.com/photos/33087714@N04/15709773049">Jim Bauer</a></small>

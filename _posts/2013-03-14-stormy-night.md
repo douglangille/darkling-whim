@@ -12,6 +12,15 @@ tags:
   - intimacy
   - eerie
 feature: /assets/images/stormy-night/3225059631_daa9ddfbcf_b_stormy-night.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "'twas a dark and stormy night..."
+image_creator: "different2une"
+image_creator_url: "https://www.flickr.com/photos/different2une/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/different2une/3225059631/"
+image_license: "CC BY 2.0"
+image_license_url: "https://creativecommons.org/licenses/by/2.0/"
 ---
 # Stormy Night
 
@@ -411,5 +420,3 @@ My songstress was silent. Her music was gone forever.
 ***
 
 TO BE CONTINUED...?
-
-<small>Photo by <a href="http://www.flickr.com/photos/8135074@N07/3225059631">different2une</a></small>

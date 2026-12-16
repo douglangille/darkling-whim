@@ -12,6 +12,15 @@ tags:
   - tension
   - poetry
 feature: /assets/images/the-last-ride/5807577702_2b25ec5d7a_bicycle-wheel.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "Shimano Ultegra Rear Hub"
+image_creator: "vxla"
+image_creator_url: "https://www.flickr.com/photos/vxla/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/vxla/5807577702/"
+image_license: "CC BY 2.0"
+image_license_url: "https://creativecommons.org/licenses/by/2.0/"
 ---
 # The Last Ride
 
@@ -24,5 +33,3 @@ The light was getting dim
  If only my brakes weren't so worn  
  My plight looking grim  
  Would they find my body in the morn?
-
-<small>Photo by <a href="http://www.flickr.com/photos/14812197@N00/5807577702">vxla</a></small>

@@ -11,6 +11,9 @@ tags:
   - tension
   - wit
 feature: /assets/images/late-night-snack/feature.png
+image_type: "ai"
+image_status: "verified"
+image_source: "OpenAI"
 ---
 # Late Night Snack
 

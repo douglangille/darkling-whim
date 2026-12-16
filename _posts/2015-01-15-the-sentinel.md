@@ -11,6 +11,8 @@ tags:
   - kith-kin
   - eerie
 feature: /assets/images/the-sentinel/20140313-090105.jpg
+image_type: "unknown"
+image_status: "unresolved"
 ---
 # The Sentinel
 

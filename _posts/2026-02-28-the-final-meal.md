@@ -10,6 +10,8 @@ tags:
   - intimacy
   - melancholy
 feature: /assets/images/the-final-meal/feature.png
+image_type: "ai"
+image_status: "inferred"
 ---
 # The Final Meal
 

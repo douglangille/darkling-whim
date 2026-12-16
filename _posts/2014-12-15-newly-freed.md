@@ -12,6 +12,11 @@ tags:
   - melancholy
   - poetry
 feature: /assets/images/newly-freed/16679994001_e322a3ab83_b.jpg
+image_type: "photo"
+image_status: "unresolved"
+image_creator: "final gather"
+image_source: "Flickr"
+image_source_url: "http://www.flickr.com/photos/23629083@N03/16679994001"
 ---
 # Newly Freed
 
@@ -24,5 +29,3 @@ thin glaze on puddles
 fireworks blaze the night  
  painted cotton, frozen sky  
  promise a new start
-
-<small>Photo by <a href="http://www.flickr.com/photos/23629083@N03/16679994001">final gather</a></small>

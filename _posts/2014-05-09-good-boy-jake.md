@@ -12,6 +12,11 @@ tags:
   - wit
   - poetry
 feature: /assets/images/good-boy-jake/32221740_530a3d192c_b.jpg
+image_type: "photo"
+image_status: "unresolved"
+image_creator: "mrpattersonsir"
+image_source: "Flickr"
+image_source_url: "http://www.flickr.com/photos/51035609472@N01/32221740"
 ---
 # Good Boy, Jake
 
@@ -41,5 +46,3 @@ He snatched the fish in his mighty jaws,
  I knew I'd share with him this treat.
 
 Good boy, Jake.
-
-<small>Photo by <a href="http://www.flickr.com/photos/51035609472@N01/32221740">mrpattersonsir</a></small>

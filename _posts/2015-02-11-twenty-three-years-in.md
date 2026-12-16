@@ -12,6 +12,15 @@ tags:
   - melancholy
   - poetry
 feature: /assets/images/twenty-three-years-in/458439328_3f09c74cfa_bed-night.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "Shabbat Candles Burning Down"
+image_creator: "Sam Felder"
+image_creator_url: "https://www.flickr.com/photos/samfelder/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/samfelder/458439328/"
+image_license: "CC BY-SA 2.0"
+image_license_url: "https://creativecommons.org/licenses/by-sa/2.0/"
 ---
 # Twenty-Three Years In
 
@@ -29,5 +38,3 @@ Strange to each other and to ourselves
  Fan the embers, kindle the flame  
  Time yet enough to imagine a life  
  Together our life to reclaim
-
-<small>Photo by <a href="http://www.flickr.com/photos/43671133974@N01/458439328">Sam Felder</a></small>

@@ -11,6 +11,8 @@ tags:
   - solitude
   - tension
 feature: /assets/images/father-time-versus-the-time-demons/20141022_003057000_iOS.jpg
+image_type: "unknown"
+image_status: "unresolved"
 ---
 # Father Time Versus the Time Demons
 

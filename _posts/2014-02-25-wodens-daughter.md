@@ -11,6 +11,14 @@ tags:
   - intimacy
   - melancholy
 feature: /assets/images/wodens-daughter/precipice_by_machelko.jpg
+image_type: "art"
+image_status: "verified"
+image_title: "Precipice"
+image_creator: "Machelko"
+image_creator_url: "https://www.deviantart.com/machelko"
+image_source: "DeviantArt"
+image_source_url: "https://www.deviantart.com/machelko/art/Precipice-97288424"
+image_license: "All rights reserved"
 ---
 # Woden's Daughter
 
@@ -23,5 +31,3 @@ Then, he was beside her, and she felt Loki's heat. His fire warmed her against t
 Brynhildr turned and took her lover's hand into her own and he kissed her, breathing fire into her soul.
 
 Yes, she would become more than an abandoned warrior princess. Brynhildr would become Valkyrie and woe to those who opposed her vengeance.
-
-<small>Photo by <a href="http://machelko.deviantart.com/art/Precipice-97288424">Machelko</a></small>

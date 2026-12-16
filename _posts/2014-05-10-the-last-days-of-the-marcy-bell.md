@@ -11,6 +11,15 @@ tags:
   - solitude
   - tension
 feature: /assets/images/the-last-days-of-the-marcy-bell/3375982065_d2b7a3b27b_o.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "Stormy Waves"
+image_creator: "Travels with a dog and a Camera :)"
+image_creator_url: "https://www.flickr.com/photos/bluesky4691/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/bluesky4691/3375982065/"
+image_license: "CC BY 2.0"
+image_license_url: "https://creativecommons.org/licenses/by/2.0/"
 ---
 # The Last Days of the Marcy Bell
 

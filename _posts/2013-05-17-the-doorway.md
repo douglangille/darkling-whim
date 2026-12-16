@@ -11,6 +11,15 @@ tags:
   - kith-kin
   - melancholy
 feature: /assets/images/the-doorway/19413383176_76321090c1_b_doorway.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "IMG_0835"
+image_creator: "aislinnv"
+image_creator_url: "https://www.flickr.com/photos/aislinnv/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/aislinnv/19413383176/"
+image_license: "CC BY-SA 2.0"
+image_license_url: "https://creativecommons.org/licenses/by-sa/2.0/"
 ---
 # The Doorway
 
@@ -123,5 +132,3 @@ I took the young faerie's hand and clasped it between both of mine. "Yes, Kylie.
 ***
 
 TO BE CONTINUED...
-
-<small>Photo by <a href="http://www.flickr.com/photos/15256562@N00/19413383176">aislinnv</a></small>

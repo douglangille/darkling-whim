@@ -10,6 +10,15 @@ tags:
   - kith-kin
   - wit
 feature: /assets/images/tommy-collects/4298179061_d2402b6ded_b.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "DSC07092"
+image_creator: "Stuart Conner"
+image_creator_url: "https://www.flickr.com/photos/stuartconner/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/stuartconner/4298179061/"
+image_license: "CC BY-ND 2.0"
+image_license_url: "https://creativecommons.org/licenses/by-nd/2.0/"
 ---
 # Tommy Collects
 
@@ -56,5 +65,3 @@ Marty bowed his head. It was this small and shameful gesture that clicked someth
 "Where?"
 
 "Salvatore's, dim-wit. To get the ring back."
-
-<small>Photo by <a href="http://www.flickr.com/photos/37826605@N05/4298179061">Stuart Conner</a></small>

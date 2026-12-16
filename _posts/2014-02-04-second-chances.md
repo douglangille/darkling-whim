@@ -11,6 +11,14 @@ tags:
   - intimacy
   - wit
 feature: /assets/images/second-chances/bar_by_zeitweilig.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "Bar"
+image_creator: "zeitweilig"
+image_creator_url: "https://www.deviantart.com/zeitweilig"
+image_source: "DeviantArt"
+image_source_url: "https://www.deviantart.com/zeitweilig/art/Bar-42215166"
+image_license: "All rights reserved"
 ---
 # Second Chances
 
@@ -71,5 +79,3 @@ Jughead sauntered over, grasping the necks of both bottles. A wry grin crept int
 "Ya know," he said. "I could just give Dilton a call. He's ordained. It'd be a shame to let the moment pass."
 
 Archie looked at Betty. Her blue eyes sparkled as she smiled.
-
-<small>Photo by <a href="http://zeitweilig.deviantart.com/art/Bar-42215166">zeitweilig</a></small>

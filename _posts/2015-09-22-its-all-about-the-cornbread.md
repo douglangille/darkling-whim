@@ -12,6 +12,15 @@ tags:
   - solitude
   - wit
 feature: /assets/images/its-all-about-the-cornbread/2205670531_8e595a7a0a_b.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "Cornbread"
+image_creator: "tristanf"
+image_creator_url: "https://www.flickr.com/photos/tristanf/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/tristanf/2205670531/"
+image_license: "CC BY 2.0"
+image_license_url: "https://creativecommons.org/licenses/by/2.0/"
 ---
 # It's All About the Cornbread
 

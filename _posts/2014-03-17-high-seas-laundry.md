@@ -12,6 +12,11 @@ tags:
   - wit
   - poetry
 feature: /assets/images/high-seas-laundry/ed35b80a2df71c3e81584d04ee44408be273e7d61ab617499df6_640_pirate.png
+image_type: "photo"
+image_status: "inferred"
+image_source: "Pixabay"
+image_license: "CC0 (Pixabay terms before 2019)"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # High Seas Laundry
 

@@ -11,6 +11,15 @@ tags:
   - solitude
   - eerie
 feature: /assets/images/the-apprentice/8362770480_565fda5a56_b.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "Axe"
+image_creator: "grongar"
+image_creator_url: "https://www.flickr.com/photos/grongar/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/grongar/8362770480/"
+image_license: "CC BY 2.0"
+image_license_url: "https://creativecommons.org/licenses/by/2.0/"
 ---
 # The Apprentice
 
@@ -25,5 +34,3 @@ This woman drives to the farmhouse and pulls in. It's the middle of the night, t
 She nods slowly as I share the secret armoury within the barn, the scent of fresh straw intoxicating. I guide my apprentice to collect the tools of our trade. *Sickle or scythe*, she asks. I direct her to the axe leaning against the winter's wood. She draws her slender finger down the metal blade; the thin line of blood looks enticing, and I swoon as she sucks away the sting.
 
 We look to the house longingly. Three souls inside for Azrael's collection. *Excellent*. I bade her open the door and walk inside.
-
-<small>Photo by <a href="http://www.flickr.com/photos/70757891@N00/8362770480">grongar</a></small>

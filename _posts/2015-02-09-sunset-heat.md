@@ -11,6 +11,8 @@ tags:
   - solitude
   - melancholy
 feature: /assets/images/sunset-heat/end-of-the-day.jpg
+image_type: "unknown"
+image_status: "unresolved"
 ---
 # Sunset Heat
 

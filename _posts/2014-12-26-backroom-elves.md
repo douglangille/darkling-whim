@@ -11,6 +11,15 @@ tags:
   - kith-kin
   - wit
 feature: /assets/images/backroom-elves/5297560931_2107f4287a_christmas-elf.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "Creepy elf"
+image_creator: "quinn.anya"
+image_creator_url: "https://www.flickr.com/photos/quinnanya/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/quinnanya/5297560931/"
+image_license: "CC BY-SA 2.0"
+image_license_url: "https://creativecommons.org/licenses/by-sa/2.0/"
 ---
 # Backroom Elves
 
@@ -37,5 +46,3 @@ feature: /assets/images/backroom-elves/5297560931_2107f4287a_christmas-elf.jpg
 "Asshole."
 
 "You'd know."
-
-<small>Photo by <a href="http://www.flickr.com/photos/53326337@N00/5297560931">quinn.anya</a></small>

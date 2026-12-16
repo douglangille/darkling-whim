@@ -11,6 +11,15 @@ tags:
   - intimacy
   - wit
 feature: /assets/images/maggies-secret/4577104544_a4f06dc810_b.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "Oriental Magpie Robin (Copsychus saularis)"
+image_creator: "arunkumud"
+image_creator_url: "https://www.flickr.com/photos/29801206@N07/"
+image_source: "Flickr"
+image_source_url: "https://www.flickr.com/photos/29801206@N07/4577104544/"
+image_license: "CC BY-ND 2.0"
+image_license_url: "https://creativecommons.org/licenses/by-nd/2.0/"
 ---
 # Maggie's Secret
 
@@ -43,5 +52,3 @@ feature: /assets/images/maggies-secret/4577104544_a4f06dc810_b.jpg
 "Argh. You're driving me nuts, woman."
 
 "Mission accomplished, 'grandpa'."
-
-<small>Photo by <a href="http://www.flickr.com/photos/29801206@N07/4577104544">arunkumud</a></small>

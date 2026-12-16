@@ -12,6 +12,11 @@ tags:
   - wit
 excerpt: Doug leans back in his Lazyboy and stretches his arms over his head with laced fingers.
 feature: /assets/images/the-writer/8226570181_e9e2fde4fd_writer.jpg
+image_type: "photo"
+image_status: "unresolved"
+image_creator: "kbowenwriter"
+image_source: "Flickr"
+image_source_url: "http://www.flickr.com/photos/83166036@N02/8226570181"
 ---
 # The Writer
 
@@ -26,5 +31,3 @@ He makes a loud random noise, shakes his jowls and sits forward with a plop. The
 With a hunched posture, Doug plucks away at the keyboard in his signature three-fingered Muppet-fashion. 
 
 *Chapter Thirty-Seven.*
-
-<small>Photo by <a href="http://www.flickr.com/photos/83166036@N02/8226570181">kbowenwriter</a></small>

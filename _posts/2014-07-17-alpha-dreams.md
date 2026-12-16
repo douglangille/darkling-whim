@@ -11,6 +11,14 @@ tags:
   - kith-kin
   - melancholy
 feature: /assets/images/alpha-dreams/Pug_portrait.jpg
+image_type: "photo"
+image_status: "verified"
+image_title: "Pug portrait"
+image_creator: "John Attebury"
+image_source: "Wikimedia Commons"
+image_source_url: "https://commons.wikimedia.org/wiki/File:Pug_portrait.jpg"
+image_license: "CC BY 2.0"
+image_license_url: "https://creativecommons.org/licenses/by/2.0/"
 ---
 # Alpha Dreams
 

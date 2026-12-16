@@ -11,6 +11,11 @@ tags:
   - solitude
   - tension
 feature: /assets/images/how-to-get-ahead/ed3cb80d28f01c3e81584d04ee44408be273e7d71fb818499cf5_640_medusa.jpg
+image_type: "photo"
+image_status: "inferred"
+image_source: "Pixabay"
+image_license: "CC0 (Pixabay terms before 2019)"
+image_license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
 ---
 # How to Get Ahead
 

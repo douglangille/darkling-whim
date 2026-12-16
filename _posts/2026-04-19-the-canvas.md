@@ -10,6 +10,9 @@ header:
   overlay_image: /assets/images/the-canvas/IMG_0126.jpeg
 feature: /assets/images/the-canvas/IMG_0126.jpeg
 feature_y: 50.0%
+image_type: "ai"
+image_status: "verified"
+image_source: "Google"
 ---
 # The Canvas
 
